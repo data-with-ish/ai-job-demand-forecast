@@ -29,26 +29,36 @@ def future_months(panel: Panel, h: int) -> tuple[pd.DatetimeIndex, np.ndarray]:
     return dates, dates.month.values
 
 
-def scenario_forecasts(panel: Panel, model, h: int = 12) -> pd.DataFrame:
-    """Forecast ``h`` months ahead under every scenario with an already fitted model."""
+def scenario_forecasts(
+    panel: Panel, model, h: int = 12, q: np.ndarray | None = None
+) -> pd.DataFrame:
+    """Forecast ``h`` months ahead under every scenario with an already fitted model.
+
+    If ``q`` (conformal quantiles per horizon step) is given, 80% prediction
+    intervals ``lo`` and ``hi`` are added around each scenario's forecast.
+    """
     dates, months = future_months(panel, h)
+    vol = np.std(np.diff(panel.logy, axis=1), axis=1)
     rows = []
     for scen, mult in SCENARIOS.items():
         path = adoption_path(panel.ai, h, mult)
-        pred = np.exp(model.predict(h, path, months))
+        log_pred = model.predict(h, path, months)
+        pred = np.exp(log_pred)
         for i, occ in enumerate(panel.occupations):
             for k in range(h):
-                rows.append(
-                    {
-                        "model": model.name,
-                        "scenario": scen,
-                        "occupation": occ,
-                        "group": panel.groups[i],
-                        "date": dates[k],
-                        "ai_adoption": path[k],
-                        "forecast": pred[i, k],
-                    }
-                )
+                row = {
+                    "model": model.name,
+                    "scenario": scen,
+                    "occupation": occ,
+                    "group": panel.groups[i],
+                    "date": dates[k],
+                    "ai_adoption": path[k],
+                    "forecast": pred[i, k],
+                }
+                if q is not None:
+                    row["lo"] = float(np.exp(log_pred[i, k] - q[k] * vol[i]))
+                    row["hi"] = float(np.exp(log_pred[i, k] + q[k] * vol[i]))
+                rows.append(row)
     return pd.DataFrame(rows)
 
 

@@ -1,16 +1,31 @@
-model,group,smape,mae,mase
-ETS (Holt-Winters),Complementary,5.109,436.006,0.676
-ETS (Holt-Winters),Exposed,6.58,167.481,0.62
-ETS (Holt-Winters),Low exposure,3.209,434.782,0.536
-GBM (no AI index),Complementary,7.076,596.382,0.923
-GBM (no AI index),Exposed,9.639,279.942,0.966
-GBM (no AI index),Low exposure,4.659,694.494,0.81
-GBM + AI index,Complementary,6.332,515.312,0.824
-GBM + AI index,Exposed,6.046,154.097,0.567
-GBM + AI index,Low exposure,3.677,549.033,0.635
-SARIMAX + AI index,Complementary,5.072,450.26,0.681
-SARIMAX + AI index,Exposed,5.836,162.068,0.542
-SARIMAX + AI index,Low exposure,3.578,519.618,0.617
-Seasonal naive,Complementary,12.504,688.741,1.457
-Seasonal naive,Exposed,9.025,253.926,0.856
-Seasonal naive,Low exposure,3.206,462.843,0.547
+model,ai_path,group,smape,mae,mase
+ETS (Holt-Winters),assumed,Complementary,6.956,447.002,0.895
+ETS (Holt-Winters),assumed,Exposed,6.78,195.667,0.64
+ETS (Holt-Winters),assumed,Low exposure,3.271,451.715,0.523
+ETS (Holt-Winters),observed,Complementary,6.956,447.002,0.895
+ETS (Holt-Winters),observed,Exposed,6.78,195.667,0.64
+ETS (Holt-Winters),observed,Low exposure,3.271,451.715,0.523
+GBM (no AI index),assumed,Complementary,8.73,594.314,1.114
+GBM (no AI index),assumed,Exposed,9.449,291.627,0.932
+GBM (no AI index),assumed,Low exposure,4.314,629.614,0.708
+GBM (no AI index),observed,Complementary,8.73,594.314,1.114
+GBM (no AI index),observed,Exposed,9.449,291.627,0.932
+GBM (no AI index),observed,Low exposure,4.314,629.614,0.708
+GBM + AI index,assumed,Complementary,7.134,484.485,0.927
+GBM + AI index,assumed,Exposed,6.51,176.197,0.619
+GBM + AI index,assumed,Low exposure,3.966,576.203,0.651
+GBM + AI index,observed,Complementary,7.349,494.831,0.951
+GBM + AI index,observed,Exposed,6.446,174.119,0.611
+GBM + AI index,observed,Low exposure,4.336,635.885,0.711
+SARIMAX + AI index,assumed,Complementary,6.372,480.894,0.845
+SARIMAX + AI index,assumed,Exposed,6.178,173.928,0.575
+SARIMAX + AI index,assumed,Low exposure,4.325,661.18,0.727
+SARIMAX + AI index,observed,Complementary,7.379,539.322,0.992
+SARIMAX + AI index,observed,Exposed,7.068,194.634,0.649
+SARIMAX + AI index,observed,Low exposure,5.032,788.799,0.858
+Seasonal naive,assumed,Complementary,13.769,695.208,1.638
+Seasonal naive,assumed,Exposed,8.056,234.383,0.768
+Seasonal naive,assumed,Low exposure,3.774,555.426,0.623
+Seasonal naive,observed,Complementary,13.769,695.208,1.638
+Seasonal naive,observed,Exposed,8.056,234.383,0.768
+Seasonal naive,observed,Low exposure,3.774,555.426,0.623

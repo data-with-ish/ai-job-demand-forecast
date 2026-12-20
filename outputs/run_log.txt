@@ -1,22 +1,26 @@
 Panel: 12 occupations x 106 months (2018-01 to 2026-10)
-Backtesting (this refits every model at every origin)...
+Backtesting (refits every model at every origin; a few minutes)...
 
-Overall backtest metrics:
-              model  smape     mae  mase
-SARIMAX + AI index  5.081 323.504 0.595
-ETS (Holt-Winters)  5.370 301.437 0.613
-    GBM + AI index  5.525 343.134 0.649
- GBM (no AI index)  7.754 462.690 0.916
-    Seasonal naive  8.440 414.859 0.929
+Backtest metrics:
+              model  ai_path  smape     mae  mase
+ETS (Holt-Winters)  assumed  5.947 322.513 0.674
+SARIMAX + AI index  assumed  5.763 372.482 0.680
+    GBM + AI index  assumed  6.030 353.271 0.704
+ GBM (no AI index)  assumed  7.985 451.796 0.922
+    Seasonal naive  assumed  8.414 429.850 0.949
+ETS (Holt-Winters) observed  5.947 322.513 0.674
+    GBM + AI index observed  6.145 369.738 0.721
+SARIMAX + AI index observed  6.636 429.347 0.787
+ GBM (no AI index) observed  7.985 451.796 0.922
+    Seasonal naive observed  8.414 429.850 0.949
 
-sMAPE by group:
- group               Complementary  Exposed  Low exposure
-model                                                   
-ETS (Holt-Winters)           5.11     6.58          3.21
-GBM (no AI index)            7.08     9.64          4.66
-GBM + AI index               6.33     6.05          3.68
-SARIMAX + AI index           5.07     5.84          3.58
-Seasonal naive              12.50     9.02          3.21
+Out-of-sample coverage of 80% intervals:
+              model  coverage  width_pct    n
+ETS (Holt-Winters)      89.5       22.2 1080
+ GBM (no AI index)      81.0       26.5 1080
+    GBM + AI index      83.2       20.8 1080
+SARIMAX + AI index      90.5       22.4 1080
+    Seasonal naive      81.9       28.3 1080
 
 Fitting final models on all history and forecasting 12 months...
 
@@ -34,20 +38,5 @@ Customer Service Reps       Exposed            0.6  -3.7           -9.1        -
     Registered Nurses  Low exposure            3.7   4.0            4.3         0.6
       Data Scientists Complementary            7.2   8.3            9.7         2.5
          ML Engineers Complementary            8.7  14.6           23.0        14.3
-
-Base case, SARIMAX vs GBM:
-            occupation         group  Base_sarimax  Base_gbm
-    Graphic Designers       Exposed          -5.4      -1.0
-   Bookkeeping Clerks       Exposed          -4.8     -13.6
-          Translators       Exposed          -4.4      -6.5
-Customer Service Reps       Exposed          -3.7      -7.5
-      Content Writers       Exposed          -3.6      -1.7
-           Paralegals       Exposed          -3.5      -9.1
-         Electricians  Low exposure           1.0      -0.0
-  Software Developers Complementary           3.3      -0.2
-        Truck Drivers  Low exposure           3.5      -0.6
-    Registered Nurses  Low exposure           4.0      -0.1
-      Data Scientists Complementary           8.3       7.5
-         ML Engineers Complementary          14.6      13.7
 
 Done. Tables and figures are in outputs/

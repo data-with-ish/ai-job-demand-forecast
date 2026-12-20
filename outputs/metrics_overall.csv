@@ -1,6 +1,11 @@
-model,smape,mae,mase
-SARIMAX + AI index,5.081,323.504,0.595
-ETS (Holt-Winters),5.37,301.437,0.613
-GBM + AI index,5.525,343.134,0.649
-GBM (no AI index),7.754,462.69,0.916
-Seasonal naive,8.44,414.859,0.929
+model,ai_path,smape,mae,mase
+ETS (Holt-Winters),assumed,5.947,322.513,0.674
+SARIMAX + AI index,assumed,5.763,372.482,0.68
+GBM + AI index,assumed,6.03,353.271,0.704
+GBM (no AI index),assumed,7.985,451.796,0.922
+Seasonal naive,assumed,8.414,429.85,0.949
+ETS (Holt-Winters),observed,5.947,322.513,0.674
+GBM + AI index,observed,6.145,369.738,0.721
+SARIMAX + AI index,observed,6.636,429.347,0.787
+GBM (no AI index),observed,7.985,451.796,0.922
+Seasonal naive,observed,8.414,429.85,0.949

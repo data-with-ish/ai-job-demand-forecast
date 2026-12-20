@@ -28,6 +28,7 @@ class SeasonalNaive:
     """Same month last year. The baseline every other model has to beat."""
 
     name = "Seasonal naive"
+    uses_ai = False
 
     def fit(self, panel: Panel, c: int) -> "SeasonalNaive":
         self.logy = panel.logy[:, :c]
@@ -43,6 +44,7 @@ class ETS:
     """Per-occupation Holt-Winters on log postings (damped trend, additive season)."""
 
     name = "ETS (Holt-Winters)"
+    uses_ai = False
 
     def fit(self, panel: Panel, c: int) -> "ETS":
         self.fits = []
@@ -68,6 +70,7 @@ class SarimaxAI:
     """Per-occupation seasonal ARIMA with the AI adoption index as a regressor."""
 
     name = "SARIMAX + AI index"
+    uses_ai = True
 
     def __init__(self, order=(1, 1, 1), seasonal_order=(0, 1, 1, 12)):
         self.order, self.seasonal_order = order, seasonal_order
@@ -105,6 +108,7 @@ class GlobalGBM:
 
     def __init__(self, use_ai: bool = True, seed: int = 0):
         self.use_ai = use_ai
+        self.uses_ai = use_ai
         self.seed = seed
         self.name = "GBM + AI index" if use_ai else "GBM (no AI index)"
 

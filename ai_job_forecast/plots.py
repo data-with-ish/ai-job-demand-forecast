@@ -47,26 +47,56 @@ def plot_history(panel: Panel, out_dir: Path) -> None:
 
 
 def plot_backtest(metrics: pd.DataFrame, by_group: pd.DataFrame, out_dir: Path) -> None:
-    fig, axes = plt.subplots(1, 2, figsize=(11, 3.8))
-    order = metrics.sort_values("mase")["model"].tolist()
-    m = metrics.set_index("model").loc[order]
-    axes[0].barh(m.index, m["mase"], color="#1f77b4")
+    """Left: MASE per model under the observed and the assumed AI path. Right: sMAPE by group."""
+    fig, axes = plt.subplots(1, 2, figsize=(12, 4.2))
+    mase = metrics.pivot(index="model", columns="ai_path", values="mase")
+    order = mase.sort_values("assumed").index.tolist()
+    mase = mase.loc[order]
+    y = np.arange(len(mase))
+    axes[0].barh(y - 0.2, mase["assumed"], 0.38, color="#1f77b4", label="AI path forecast (realistic)")
+    axes[0].barh(y + 0.2, mase["observed"], 0.38, color="#a9cce3", label="AI path known (optimistic)")
+    axes[0].set_yticks(y)
+    axes[0].set_yticklabels(mase.index)
     axes[0].invert_yaxis()
     axes[0].axvline(1.0, color="black", lw=0.8, ls="--")
-    axes[0].set_title("Overall MASE (lower is better; 1.0 = seasonal naive in-sample)")
-    for y, v in enumerate(m["mase"]):
-        axes[0].text(v, y, f" {v:.2f}", va="center")
+    axes[0].set_title("MASE, 12-month horizon (lower is better)")
+    for yi, v in zip(y, mase["assumed"]):
+        axes[0].text(v, yi - 0.2, f" {v:.2f}", va="center", fontsize=8)
+    axes[0].legend(frameon=False, fontsize=8, loc="upper center", bbox_to_anchor=(0.5, -0.08), ncol=2)
+    axes[0].set_xlim(0, 1.05)
 
-    piv = by_group.pivot(index="model", columns="group", values="smape").loc[order]
+    g = by_group[by_group["ai_path"] == "assumed"]
+    piv = g.pivot(index="model", columns="group", values="smape").loc[order]
     x = np.arange(len(piv))
     w = 0.8 / len(piv.columns)
-    for j, g in enumerate(piv.columns):
-        axes[1].bar(x + j * w, piv[g], w, label=g, color=GROUP_COLORS.get(g))
+    for j, grp in enumerate(piv.columns):
+        axes[1].bar(x + j * w, piv[grp], w, label=grp, color=GROUP_COLORS.get(grp))
     axes[1].set_xticks(x + w * (len(piv.columns) - 1) / 2)
     axes[1].set_xticklabels(piv.index, rotation=20, ha="right")
-    axes[1].set_title("sMAPE (%) by occupation group")
+    axes[1].set_title("sMAPE (%) by occupation group, AI path forecast")
     axes[1].legend(frameon=False)
     _save(fig, out_dir, "02_backtest.png")
+
+
+def plot_coverage(cov: pd.DataFrame, out_dir: Path, nominal: float = 80.0) -> None:
+    """Empirical coverage of the 80% intervals, out of sample, by horizon bucket."""
+    piv = cov.pivot(index="model", columns="step_bucket", values="coverage")
+    wid = cov.pivot(index="model", columns="step_bucket", values="width_pct")
+    fig, axes = plt.subplots(1, 2, figsize=(11, 3.8))
+    x = np.arange(len(piv))
+    w = 0.8 / len(piv.columns)
+    for j, b in enumerate(piv.columns):
+        axes[0].bar(x + j * w, piv[b], w, label=f"steps {b}")
+        axes[1].bar(x + j * w, wid[b], w, label=f"steps {b}")
+    for ax in axes:
+        ax.set_xticks(x + w * (len(piv.columns) - 1) / 2)
+        ax.set_xticklabels(piv.index, rotation=20, ha="right")
+    axes[0].axhline(nominal, color="black", ls="--", lw=1)
+    axes[0].set_ylim(0, 100)
+    axes[0].set_title(f"Out-of-sample coverage of {nominal:.0f}% intervals (dashed = target)")
+    axes[0].legend(frameon=False, fontsize=8, loc="lower right")
+    axes[1].set_title("Mean interval width (% of forecast)")
+    _save(fig, out_dir, "05_interval_coverage.png")
 
 
 def plot_scenarios(panel: Panel, fc: pd.DataFrame, out_dir: Path, picks: list[str]) -> None:
@@ -80,9 +110,11 @@ def plot_scenarios(panel: Panel, fc: pd.DataFrame, out_dir: Path, picks: list[st
         for scen, color in SCENARIO_COLORS.items():
             s = fc[(fc["occupation"] == occ) & (fc["scenario"] == scen)]
             ax.plot(s["date"], s["forecast"], color=color, lw=1.6, label=scen)
+            if scen == "Base" and "lo" in s:
+                ax.fill_between(s["date"], s["lo"], s["hi"], color=color, alpha=0.15, lw=0)
         ax.set_title(f"{occ} ({panel.groups[i]})", fontsize=9)
     axes.ravel()[0].legend(frameon=False, fontsize=8)
-    fig.suptitle("12-month forecast under three AI-adoption paths", y=1.0)
+    fig.suptitle("12-month forecast under three AI-adoption paths (shaded: 80% interval, base case)", y=1.0)
     _save(fig, out_dir, "03_scenarios.png")
 
 

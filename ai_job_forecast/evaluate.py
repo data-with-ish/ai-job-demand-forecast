@@ -8,10 +8,7 @@ import numpy as np
 import pandas as pd
 
 from .data import Panel
-
-
-def smape(actual: np.ndarray, pred: np.ndarray) -> float:
-    return float(np.mean(2 * np.abs(pred - actual) / (np.abs(actual) + np.abs(pred))) * 100)
+from .scenarios import adoption_path
 
 
 def mase_scale(levels_train: np.ndarray) -> float:
@@ -20,17 +17,23 @@ def mase_scale(levels_train: np.ndarray) -> float:
 
 
 def backtest(
-    panel: Panel, models: list, horizon: int = 6, n_origins: int = 6, step: int = 3
+    panel: Panel, models: list, horizon: int = 12, n_origins: int = 12, step: int = 2
 ) -> pd.DataFrame:
     """Refit every model at each origin and forecast the next ``horizon`` months.
 
-    Origins are spaced ``step`` months apart and end so that the last test
-    window finishes at the end of the data. Returns one row per
-    (origin, model, occupation, horizon step).
+    Each forecast is produced under two assumptions about AI adoption:
 
-    The observed AI adoption path is supplied for the test window, so scores
-    answer: "if we knew how AI adoption would evolve, how good is the
-    forecast?" Scenario forecasts later replace it with assumed paths.
+    * ``observed``: the true adoption path is supplied. Scores answer "if we
+      knew how adoption would evolve, how good is the forecast?" This is
+      optimistic, because nobody knows the future path.
+    * ``assumed``: the path is itself forecast from data available at the origin
+      (recent pace, fading over time). This is what a real forecaster could do.
+
+    Models that ignore the AI index give identical forecasts under both.
+
+    Origins are spaced ``step`` months apart and end so the last test window
+    finishes at the end of the data. Returns one row per
+    (origin, model, ai_path, occupation, horizon step).
     """
     n = panel.n_time
     origins = [n - horizon - step * k for k in range(n_origins)][::-1]
@@ -38,23 +41,35 @@ def backtest(
     rows = []
     for c in origins:
         scales = [mase_scale(levels[i, :c]) for i in range(len(panel.occupations))]
+        vol = np.std(np.diff(panel.logy[:, :c], axis=1), axis=1)  # scale for intervals
+        months_f = panel.months[c : c + horizon]
+        assumed = adoption_path(panel.ai[:c], horizon, 1.0)
         for proto in models:
             model = copy.deepcopy(proto).fit(panel, c)
-            pred = np.exp(model.predict(horizon, panel.ai[c : c + horizon], panel.months[c : c + horizon]))
-            for i, occ in enumerate(panel.occupations):
-                for k in range(horizon):
-                    rows.append(
-                        {
-                            "origin": panel.dates[c].strftime("%Y-%m"),
-                            "model": model.name,
-                            "occupation": occ,
-                            "group": panel.groups[i],
-                            "step": k + 1,
-                            "actual": levels[i, c + k],
-                            "forecast": pred[i, k],
-                            "scale": scales[i],
-                        }
-                    )
+            preds = {"observed": model.predict(horizon, panel.ai[c : c + horizon], months_f)}
+            preds["assumed"] = (
+                model.predict(horizon, assumed, months_f) if model.uses_ai else preds["observed"]
+            )
+            for path, log_pred in preds.items():
+                for i, occ in enumerate(panel.occupations):
+                    for k in range(horizon):
+                        rows.append(
+                            {
+                                "c": c,
+                                "origin": panel.dates[c].strftime("%Y-%m"),
+                                "model": model.name,
+                                "ai_path": path,
+                                "occupation": occ,
+                                "group": panel.groups[i],
+                                "step": k + 1,
+                                "actual": levels[i, c + k],
+                                "forecast": float(np.exp(log_pred[i, k])),
+                                "log_actual": panel.logy[i, c + k],
+                                "log_forecast": float(log_pred[i, k]),
+                                "scale": scales[i],
+                                "vol": vol[i],
+                            }
+                        )
     return pd.DataFrame(rows)
 
 
