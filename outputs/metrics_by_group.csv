@@ -1,0 +1,16 @@
+model,group,smape,mae,mase
+ETS (Holt-Winters),Complementary,5.109,436.006,0.676
+ETS (Holt-Winters),Exposed,6.58,167.481,0.62
+ETS (Holt-Winters),Low exposure,3.209,434.782,0.536
+GBM (no AI index),Complementary,7.076,596.382,0.923
+GBM (no AI index),Exposed,9.639,279.942,0.966
+GBM (no AI index),Low exposure,4.659,694.494,0.81
+GBM + AI index,Complementary,6.332,515.312,0.824
+GBM + AI index,Exposed,6.046,154.097,0.567
+GBM + AI index,Low exposure,3.677,549.033,0.635
+SARIMAX + AI index,Complementary,5.072,450.26,0.681
+SARIMAX + AI index,Exposed,5.836,162.068,0.542
+SARIMAX + AI index,Low exposure,3.578,519.618,0.617
+Seasonal naive,Complementary,12.504,688.741,1.457
+Seasonal naive,Exposed,9.025,253.926,0.856
+Seasonal naive,Low exposure,3.206,462.843,0.547

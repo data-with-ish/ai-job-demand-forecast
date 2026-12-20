@@ -1,0 +1,13 @@
+occupation,group,Base_sarimax,Base_gbm
+Graphic Designers,Exposed,-5.4,-1.0
+Bookkeeping Clerks,Exposed,-4.8,-13.6
+Translators,Exposed,-4.4,-6.5
+Customer Service Reps,Exposed,-3.7,-7.5
+Content Writers,Exposed,-3.6,-1.7
+Paralegals,Exposed,-3.5,-9.1
+Electricians,Low exposure,1.0,-0.0
+Software Developers,Complementary,3.3,-0.2
+Truck Drivers,Low exposure,3.5,-0.6
+Registered Nurses,Low exposure,4.0,-0.1
+Data Scientists,Complementary,8.3,7.5
+ML Engineers,Complementary,14.6,13.7

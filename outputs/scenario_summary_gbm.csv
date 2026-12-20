@@ -1,0 +1,13 @@
+occupation,group,Slow adoption,Base,Fast adoption,spread_pts
+Bookkeeping Clerks,Exposed,-12.9,-13.6,-17.1,-4.2
+Paralegals,Exposed,-8.7,-9.1,-11.1,-2.4
+Customer Service Reps,Exposed,-6.9,-7.5,-8.3,-1.4
+Translators,Exposed,-8.6,-6.5,-8.7,-0.1
+Content Writers,Exposed,-1.1,-1.7,-2.2,-1.1
+Graphic Designers,Exposed,-0.9,-1.0,-1.6,-0.7
+Truck Drivers,Low exposure,-0.3,-0.6,-1.7,-1.4
+Software Developers,Complementary,1.0,-0.2,-0.6,-1.6
+Registered Nurses,Low exposure,0.9,-0.1,0.8,-0.1
+Electricians,Low exposure,1.0,-0.0,0.4,-0.6
+Data Scientists,Complementary,7.6,7.5,9.4,1.8
+ML Engineers,Complementary,12.4,13.7,14.7,2.3

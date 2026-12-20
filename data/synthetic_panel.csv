@@ -1,0 +1,1273 @@
+date,occupation,postings,ai_adoption,group
+2018-01-01,Customer Service Reps,8492,0.0213,Exposed
+2018-02-01,Customer Service Reps,9099,0.0159,Exposed
+2018-03-01,Customer Service Reps,9078,0.0231,Exposed
+2018-04-01,Customer Service Reps,9310,0.0238,Exposed
+2018-05-01,Customer Service Reps,9540,0.0123,Exposed
+2018-06-01,Customer Service Reps,9247,0.0149,Exposed
+2018-07-01,Customer Service Reps,9244,0.0206,Exposed
+2018-08-01,Customer Service Reps,8474,0.0188,Exposed
+2018-09-01,Customer Service Reps,8006,0.02,Exposed
+2018-10-01,Customer Service Reps,8132,0.0167,Exposed
+2018-11-01,Customer Service Reps,8279,0.0236,Exposed
+2018-12-01,Customer Service Reps,8503,0.0233,Exposed
+2019-01-01,Customer Service Reps,8424,0.0204,Exposed
+2019-02-01,Customer Service Reps,9223,0.0247,Exposed
+2019-03-01,Customer Service Reps,9452,0.0221,Exposed
+2019-04-01,Customer Service Reps,10225,0.0168,Exposed
+2019-05-01,Customer Service Reps,9930,0.0217,Exposed
+2019-06-01,Customer Service Reps,8888,0.0164,Exposed
+2019-07-01,Customer Service Reps,8911,0.0238,Exposed
+2019-08-01,Customer Service Reps,8383,0.0202,Exposed
+2019-09-01,Customer Service Reps,8467,0.0197,Exposed
+2019-10-01,Customer Service Reps,8803,0.0177,Exposed
+2019-11-01,Customer Service Reps,8938,0.0254,Exposed
+2019-12-01,Customer Service Reps,8477,0.0199,Exposed
+2020-01-01,Customer Service Reps,8658,0.0189,Exposed
+2020-02-01,Customer Service Reps,8433,0.0193,Exposed
+2020-03-01,Customer Service Reps,5537,0.0229,Exposed
+2020-04-01,Customer Service Reps,5985,0.0223,Exposed
+2020-05-01,Customer Service Reps,6505,0.0226,Exposed
+2020-06-01,Customer Service Reps,6573,0.0228,Exposed
+2020-07-01,Customer Service Reps,6807,0.0298,Exposed
+2020-08-01,Customer Service Reps,6586,0.0197,Exposed
+2020-09-01,Customer Service Reps,6824,0.0194,Exposed
+2020-10-01,Customer Service Reps,8101,0.0184,Exposed
+2020-11-01,Customer Service Reps,7632,0.0243,Exposed
+2020-12-01,Customer Service Reps,7973,0.0266,Exposed
+2021-01-01,Customer Service Reps,9095,0.0219,Exposed
+2021-02-01,Customer Service Reps,9577,0.0192,Exposed
+2021-03-01,Customer Service Reps,8604,0.0196,Exposed
+2021-04-01,Customer Service Reps,8876,0.0258,Exposed
+2021-05-01,Customer Service Reps,9051,0.0266,Exposed
+2021-06-01,Customer Service Reps,9299,0.0262,Exposed
+2021-07-01,Customer Service Reps,8271,0.0218,Exposed
+2021-08-01,Customer Service Reps,8378,0.0259,Exposed
+2021-09-01,Customer Service Reps,8539,0.0261,Exposed
+2021-10-01,Customer Service Reps,8369,0.0271,Exposed
+2021-11-01,Customer Service Reps,8103,0.0305,Exposed
+2021-12-01,Customer Service Reps,8226,0.0287,Exposed
+2022-01-01,Customer Service Reps,8107,0.0314,Exposed
+2022-02-01,Customer Service Reps,8747,0.0299,Exposed
+2022-03-01,Customer Service Reps,9161,0.0319,Exposed
+2022-04-01,Customer Service Reps,9410,0.0346,Exposed
+2022-05-01,Customer Service Reps,9232,0.0276,Exposed
+2022-06-01,Customer Service Reps,9264,0.0337,Exposed
+2022-07-01,Customer Service Reps,9027,0.0348,Exposed
+2022-08-01,Customer Service Reps,8415,0.036,Exposed
+2022-09-01,Customer Service Reps,8229,0.0396,Exposed
+2022-10-01,Customer Service Reps,8280,0.049,Exposed
+2022-11-01,Customer Service Reps,8279,0.0421,Exposed
+2022-12-01,Customer Service Reps,8299,0.0523,Exposed
+2023-01-01,Customer Service Reps,8805,0.0449,Exposed
+2023-02-01,Customer Service Reps,9010,0.0538,Exposed
+2023-03-01,Customer Service Reps,9952,0.0596,Exposed
+2023-04-01,Customer Service Reps,9789,0.0656,Exposed
+2023-05-01,Customer Service Reps,9278,0.0708,Exposed
+2023-06-01,Customer Service Reps,8619,0.0762,Exposed
+2023-07-01,Customer Service Reps,8308,0.0773,Exposed
+2023-08-01,Customer Service Reps,8663,0.083,Exposed
+2023-09-01,Customer Service Reps,8036,0.095,Exposed
+2023-10-01,Customer Service Reps,7919,0.0981,Exposed
+2023-11-01,Customer Service Reps,7420,0.1016,Exposed
+2023-12-01,Customer Service Reps,8475,0.1108,Exposed
+2024-01-01,Customer Service Reps,8561,0.1209,Exposed
+2024-02-01,Customer Service Reps,8268,0.1365,Exposed
+2024-03-01,Customer Service Reps,8629,0.1457,Exposed
+2024-04-01,Customer Service Reps,8996,0.1593,Exposed
+2024-05-01,Customer Service Reps,8821,0.1669,Exposed
+2024-06-01,Customer Service Reps,8391,0.182,Exposed
+2024-07-01,Customer Service Reps,8224,0.1973,Exposed
+2024-08-01,Customer Service Reps,7909,0.2076,Exposed
+2024-09-01,Customer Service Reps,7888,0.2254,Exposed
+2024-10-01,Customer Service Reps,8117,0.2361,Exposed
+2024-11-01,Customer Service Reps,6899,0.253,Exposed
+2024-12-01,Customer Service Reps,7444,0.2689,Exposed
+2025-01-01,Customer Service Reps,7886,0.282,Exposed
+2025-02-01,Customer Service Reps,8204,0.3053,Exposed
+2025-03-01,Customer Service Reps,8075,0.3181,Exposed
+2025-04-01,Customer Service Reps,7609,0.3367,Exposed
+2025-05-01,Customer Service Reps,8157,0.3551,Exposed
+2025-06-01,Customer Service Reps,8155,0.3713,Exposed
+2025-07-01,Customer Service Reps,6905,0.3883,Exposed
+2025-08-01,Customer Service Reps,7291,0.4009,Exposed
+2025-09-01,Customer Service Reps,6747,0.4148,Exposed
+2025-10-01,Customer Service Reps,6692,0.4308,Exposed
+2025-11-01,Customer Service Reps,6474,0.4384,Exposed
+2025-12-01,Customer Service Reps,6759,0.4528,Exposed
+2026-01-01,Customer Service Reps,7441,0.4661,Exposed
+2026-02-01,Customer Service Reps,7408,0.4795,Exposed
+2026-03-01,Customer Service Reps,7849,0.4964,Exposed
+2026-04-01,Customer Service Reps,7522,0.5019,Exposed
+2026-05-01,Customer Service Reps,7224,0.5139,Exposed
+2026-06-01,Customer Service Reps,7264,0.5299,Exposed
+2026-07-01,Customer Service Reps,6643,0.5318,Exposed
+2026-08-01,Customer Service Reps,6449,0.5441,Exposed
+2026-09-01,Customer Service Reps,6069,0.5447,Exposed
+2026-10-01,Customer Service Reps,6162,0.5544,Exposed
+2018-01-01,Content Writers,2426,0.0213,Exposed
+2018-02-01,Content Writers,2667,0.0159,Exposed
+2018-03-01,Content Writers,2468,0.0231,Exposed
+2018-04-01,Content Writers,2782,0.0238,Exposed
+2018-05-01,Content Writers,2649,0.0123,Exposed
+2018-06-01,Content Writers,2822,0.0149,Exposed
+2018-07-01,Content Writers,2727,0.0206,Exposed
+2018-08-01,Content Writers,2782,0.0188,Exposed
+2018-09-01,Content Writers,2547,0.02,Exposed
+2018-10-01,Content Writers,2275,0.0167,Exposed
+2018-11-01,Content Writers,2406,0.0236,Exposed
+2018-12-01,Content Writers,2325,0.0233,Exposed
+2019-01-01,Content Writers,2455,0.0204,Exposed
+2019-02-01,Content Writers,2816,0.0247,Exposed
+2019-03-01,Content Writers,2775,0.0221,Exposed
+2019-04-01,Content Writers,2641,0.0168,Exposed
+2019-05-01,Content Writers,2628,0.0217,Exposed
+2019-06-01,Content Writers,2760,0.0164,Exposed
+2019-07-01,Content Writers,2598,0.0238,Exposed
+2019-08-01,Content Writers,2628,0.0202,Exposed
+2019-09-01,Content Writers,2687,0.0197,Exposed
+2019-10-01,Content Writers,2787,0.0177,Exposed
+2019-11-01,Content Writers,2641,0.0254,Exposed
+2019-12-01,Content Writers,2321,0.0199,Exposed
+2020-01-01,Content Writers,2631,0.0189,Exposed
+2020-02-01,Content Writers,2663,0.0193,Exposed
+2020-03-01,Content Writers,1758,0.0229,Exposed
+2020-04-01,Content Writers,2075,0.0223,Exposed
+2020-05-01,Content Writers,1891,0.0226,Exposed
+2020-06-01,Content Writers,2087,0.0228,Exposed
+2020-07-01,Content Writers,2235,0.0298,Exposed
+2020-08-01,Content Writers,2084,0.0197,Exposed
+2020-09-01,Content Writers,2441,0.0194,Exposed
+2020-10-01,Content Writers,2403,0.0184,Exposed
+2020-11-01,Content Writers,2566,0.0243,Exposed
+2020-12-01,Content Writers,2459,0.0266,Exposed
+2021-01-01,Content Writers,2664,0.0219,Exposed
+2021-02-01,Content Writers,2721,0.0192,Exposed
+2021-03-01,Content Writers,2725,0.0196,Exposed
+2021-04-01,Content Writers,2763,0.0258,Exposed
+2021-05-01,Content Writers,2796,0.0266,Exposed
+2021-06-01,Content Writers,2643,0.0262,Exposed
+2021-07-01,Content Writers,2705,0.0218,Exposed
+2021-08-01,Content Writers,2685,0.0259,Exposed
+2021-09-01,Content Writers,2700,0.0261,Exposed
+2021-10-01,Content Writers,2730,0.0271,Exposed
+2021-11-01,Content Writers,2445,0.0305,Exposed
+2021-12-01,Content Writers,2532,0.0287,Exposed
+2022-01-01,Content Writers,2773,0.0314,Exposed
+2022-02-01,Content Writers,2592,0.0299,Exposed
+2022-03-01,Content Writers,2721,0.0319,Exposed
+2022-04-01,Content Writers,2910,0.0346,Exposed
+2022-05-01,Content Writers,3071,0.0276,Exposed
+2022-06-01,Content Writers,2911,0.0337,Exposed
+2022-07-01,Content Writers,2993,0.0348,Exposed
+2022-08-01,Content Writers,2833,0.036,Exposed
+2022-09-01,Content Writers,2746,0.0396,Exposed
+2022-10-01,Content Writers,2731,0.049,Exposed
+2022-11-01,Content Writers,2925,0.0421,Exposed
+2022-12-01,Content Writers,2646,0.0523,Exposed
+2023-01-01,Content Writers,2472,0.0449,Exposed
+2023-02-01,Content Writers,3008,0.0538,Exposed
+2023-03-01,Content Writers,2817,0.0596,Exposed
+2023-04-01,Content Writers,2928,0.0656,Exposed
+2023-05-01,Content Writers,3103,0.0708,Exposed
+2023-06-01,Content Writers,2677,0.0762,Exposed
+2023-07-01,Content Writers,2689,0.0773,Exposed
+2023-08-01,Content Writers,2563,0.083,Exposed
+2023-09-01,Content Writers,2542,0.095,Exposed
+2023-10-01,Content Writers,2605,0.0981,Exposed
+2023-11-01,Content Writers,2613,0.1016,Exposed
+2023-12-01,Content Writers,2651,0.1108,Exposed
+2024-01-01,Content Writers,2497,0.1209,Exposed
+2024-02-01,Content Writers,2436,0.1365,Exposed
+2024-03-01,Content Writers,2777,0.1457,Exposed
+2024-04-01,Content Writers,2787,0.1593,Exposed
+2024-05-01,Content Writers,2917,0.1669,Exposed
+2024-06-01,Content Writers,2886,0.182,Exposed
+2024-07-01,Content Writers,2774,0.1973,Exposed
+2024-08-01,Content Writers,2775,0.2076,Exposed
+2024-09-01,Content Writers,2658,0.2254,Exposed
+2024-10-01,Content Writers,2623,0.2361,Exposed
+2024-11-01,Content Writers,2396,0.253,Exposed
+2024-12-01,Content Writers,2405,0.2689,Exposed
+2025-01-01,Content Writers,2527,0.282,Exposed
+2025-02-01,Content Writers,2680,0.3053,Exposed
+2025-03-01,Content Writers,2567,0.3181,Exposed
+2025-04-01,Content Writers,2675,0.3367,Exposed
+2025-05-01,Content Writers,2613,0.3551,Exposed
+2025-06-01,Content Writers,2545,0.3713,Exposed
+2025-07-01,Content Writers,2553,0.3883,Exposed
+2025-08-01,Content Writers,2196,0.4009,Exposed
+2025-09-01,Content Writers,2182,0.4148,Exposed
+2025-10-01,Content Writers,2106,0.4308,Exposed
+2025-11-01,Content Writers,2003,0.4384,Exposed
+2025-12-01,Content Writers,2166,0.4528,Exposed
+2026-01-01,Content Writers,2376,0.4661,Exposed
+2026-02-01,Content Writers,2306,0.4795,Exposed
+2026-03-01,Content Writers,2407,0.4964,Exposed
+2026-04-01,Content Writers,2477,0.5019,Exposed
+2026-05-01,Content Writers,2507,0.5139,Exposed
+2026-06-01,Content Writers,2298,0.5299,Exposed
+2026-07-01,Content Writers,2377,0.5318,Exposed
+2026-08-01,Content Writers,2164,0.5441,Exposed
+2026-09-01,Content Writers,2028,0.5447,Exposed
+2026-10-01,Content Writers,2037,0.5544,Exposed
+2018-01-01,Translators,795,0.0213,Exposed
+2018-02-01,Translators,825,0.0159,Exposed
+2018-03-01,Translators,858,0.0231,Exposed
+2018-04-01,Translators,939,0.0238,Exposed
+2018-05-01,Translators,985,0.0123,Exposed
+2018-06-01,Translators,853,0.0149,Exposed
+2018-07-01,Translators,929,0.0206,Exposed
+2018-08-01,Translators,848,0.0188,Exposed
+2018-09-01,Translators,882,0.02,Exposed
+2018-10-01,Translators,845,0.0167,Exposed
+2018-11-01,Translators,759,0.0236,Exposed
+2018-12-01,Translators,873,0.0233,Exposed
+2019-01-01,Translators,818,0.0204,Exposed
+2019-02-01,Translators,848,0.0247,Exposed
+2019-03-01,Translators,841,0.0221,Exposed
+2019-04-01,Translators,868,0.0168,Exposed
+2019-05-01,Translators,931,0.0217,Exposed
+2019-06-01,Translators,914,0.0164,Exposed
+2019-07-01,Translators,944,0.0238,Exposed
+2019-08-01,Translators,942,0.0202,Exposed
+2019-09-01,Translators,970,0.0197,Exposed
+2019-10-01,Translators,888,0.0177,Exposed
+2019-11-01,Translators,807,0.0254,Exposed
+2019-12-01,Translators,905,0.0199,Exposed
+2020-01-01,Translators,839,0.0189,Exposed
+2020-02-01,Translators,912,0.0193,Exposed
+2020-03-01,Translators,599,0.0229,Exposed
+2020-04-01,Translators,647,0.0223,Exposed
+2020-05-01,Translators,711,0.0226,Exposed
+2020-06-01,Translators,799,0.0228,Exposed
+2020-07-01,Translators,820,0.0298,Exposed
+2020-08-01,Translators,767,0.0197,Exposed
+2020-09-01,Translators,786,0.0194,Exposed
+2020-10-01,Translators,846,0.0184,Exposed
+2020-11-01,Translators,793,0.0243,Exposed
+2020-12-01,Translators,846,0.0266,Exposed
+2021-01-01,Translators,832,0.0219,Exposed
+2021-02-01,Translators,844,0.0192,Exposed
+2021-03-01,Translators,822,0.0196,Exposed
+2021-04-01,Translators,801,0.0258,Exposed
+2021-05-01,Translators,795,0.0266,Exposed
+2021-06-01,Translators,837,0.0262,Exposed
+2021-07-01,Translators,867,0.0218,Exposed
+2021-08-01,Translators,875,0.0259,Exposed
+2021-09-01,Translators,963,0.0261,Exposed
+2021-10-01,Translators,905,0.0271,Exposed
+2021-11-01,Translators,794,0.0305,Exposed
+2021-12-01,Translators,830,0.0287,Exposed
+2022-01-01,Translators,802,0.0314,Exposed
+2022-02-01,Translators,824,0.0299,Exposed
+2022-03-01,Translators,883,0.0319,Exposed
+2022-04-01,Translators,921,0.0346,Exposed
+2022-05-01,Translators,906,0.0276,Exposed
+2022-06-01,Translators,966,0.0337,Exposed
+2022-07-01,Translators,848,0.0348,Exposed
+2022-08-01,Translators,876,0.036,Exposed
+2022-09-01,Translators,969,0.0396,Exposed
+2022-10-01,Translators,864,0.049,Exposed
+2022-11-01,Translators,899,0.0421,Exposed
+2022-12-01,Translators,840,0.0523,Exposed
+2023-01-01,Translators,860,0.0449,Exposed
+2023-02-01,Translators,851,0.0538,Exposed
+2023-03-01,Translators,863,0.0596,Exposed
+2023-04-01,Translators,848,0.0656,Exposed
+2023-05-01,Translators,910,0.0708,Exposed
+2023-06-01,Translators,847,0.0762,Exposed
+2023-07-01,Translators,914,0.0773,Exposed
+2023-08-01,Translators,911,0.083,Exposed
+2023-09-01,Translators,842,0.095,Exposed
+2023-10-01,Translators,787,0.0981,Exposed
+2023-11-01,Translators,808,0.1016,Exposed
+2023-12-01,Translators,787,0.1108,Exposed
+2024-01-01,Translators,838,0.1209,Exposed
+2024-02-01,Translators,731,0.1365,Exposed
+2024-03-01,Translators,801,0.1457,Exposed
+2024-04-01,Translators,757,0.1593,Exposed
+2024-05-01,Translators,783,0.1669,Exposed
+2024-06-01,Translators,892,0.182,Exposed
+2024-07-01,Translators,868,0.1973,Exposed
+2024-08-01,Translators,784,0.2076,Exposed
+2024-09-01,Translators,741,0.2254,Exposed
+2024-10-01,Translators,668,0.2361,Exposed
+2024-11-01,Translators,720,0.253,Exposed
+2024-12-01,Translators,806,0.2689,Exposed
+2025-01-01,Translators,742,0.282,Exposed
+2025-02-01,Translators,717,0.3053,Exposed
+2025-03-01,Translators,758,0.3181,Exposed
+2025-04-01,Translators,684,0.3367,Exposed
+2025-05-01,Translators,740,0.3551,Exposed
+2025-06-01,Translators,737,0.3713,Exposed
+2025-07-01,Translators,709,0.3883,Exposed
+2025-08-01,Translators,728,0.4009,Exposed
+2025-09-01,Translators,687,0.4148,Exposed
+2025-10-01,Translators,677,0.4308,Exposed
+2025-11-01,Translators,618,0.4384,Exposed
+2025-12-01,Translators,662,0.4528,Exposed
+2026-01-01,Translators,695,0.4661,Exposed
+2026-02-01,Translators,612,0.4795,Exposed
+2026-03-01,Translators,623,0.4964,Exposed
+2026-04-01,Translators,688,0.5019,Exposed
+2026-05-01,Translators,641,0.5139,Exposed
+2026-06-01,Translators,684,0.5299,Exposed
+2026-07-01,Translators,612,0.5318,Exposed
+2026-08-01,Translators,653,0.5441,Exposed
+2026-09-01,Translators,599,0.5447,Exposed
+2026-10-01,Translators,596,0.5544,Exposed
+2018-01-01,Paralegals,1864,0.0213,Exposed
+2018-02-01,Paralegals,1746,0.0159,Exposed
+2018-03-01,Paralegals,1733,0.0231,Exposed
+2018-04-01,Paralegals,1817,0.0238,Exposed
+2018-05-01,Paralegals,1864,0.0123,Exposed
+2018-06-01,Paralegals,1725,0.0149,Exposed
+2018-07-01,Paralegals,1863,0.0206,Exposed
+2018-08-01,Paralegals,1735,0.0188,Exposed
+2018-09-01,Paralegals,1793,0.02,Exposed
+2018-10-01,Paralegals,1544,0.0167,Exposed
+2018-11-01,Paralegals,1631,0.0236,Exposed
+2018-12-01,Paralegals,1594,0.0233,Exposed
+2019-01-01,Paralegals,1683,0.0204,Exposed
+2019-02-01,Paralegals,1831,0.0247,Exposed
+2019-03-01,Paralegals,1833,0.0221,Exposed
+2019-04-01,Paralegals,1836,0.0168,Exposed
+2019-05-01,Paralegals,1858,0.0217,Exposed
+2019-06-01,Paralegals,1888,0.0164,Exposed
+2019-07-01,Paralegals,1799,0.0238,Exposed
+2019-08-01,Paralegals,1908,0.0202,Exposed
+2019-09-01,Paralegals,1871,0.0197,Exposed
+2019-10-01,Paralegals,1852,0.0177,Exposed
+2019-11-01,Paralegals,1815,0.0254,Exposed
+2019-12-01,Paralegals,1793,0.0199,Exposed
+2020-01-01,Paralegals,1929,0.0189,Exposed
+2020-02-01,Paralegals,1802,0.0193,Exposed
+2020-03-01,Paralegals,1156,0.0229,Exposed
+2020-04-01,Paralegals,1263,0.0223,Exposed
+2020-05-01,Paralegals,1341,0.0226,Exposed
+2020-06-01,Paralegals,1374,0.0228,Exposed
+2020-07-01,Paralegals,1422,0.0298,Exposed
+2020-08-01,Paralegals,1513,0.0197,Exposed
+2020-09-01,Paralegals,1576,0.0194,Exposed
+2020-10-01,Paralegals,1616,0.0184,Exposed
+2020-11-01,Paralegals,1638,0.0243,Exposed
+2020-12-01,Paralegals,1786,0.0266,Exposed
+2021-01-01,Paralegals,1796,0.0219,Exposed
+2021-02-01,Paralegals,1738,0.0192,Exposed
+2021-03-01,Paralegals,1762,0.0196,Exposed
+2021-04-01,Paralegals,1868,0.0258,Exposed
+2021-05-01,Paralegals,1857,0.0266,Exposed
+2021-06-01,Paralegals,1731,0.0262,Exposed
+2021-07-01,Paralegals,1816,0.0218,Exposed
+2021-08-01,Paralegals,1837,0.0259,Exposed
+2021-09-01,Paralegals,1729,0.0261,Exposed
+2021-10-01,Paralegals,1781,0.0271,Exposed
+2021-11-01,Paralegals,1641,0.0305,Exposed
+2021-12-01,Paralegals,1817,0.0287,Exposed
+2022-01-01,Paralegals,1837,0.0314,Exposed
+2022-02-01,Paralegals,1777,0.0299,Exposed
+2022-03-01,Paralegals,1908,0.0319,Exposed
+2022-04-01,Paralegals,1737,0.0346,Exposed
+2022-05-01,Paralegals,1866,0.0276,Exposed
+2022-06-01,Paralegals,1905,0.0337,Exposed
+2022-07-01,Paralegals,1794,0.0348,Exposed
+2022-08-01,Paralegals,1872,0.036,Exposed
+2022-09-01,Paralegals,1920,0.0396,Exposed
+2022-10-01,Paralegals,1713,0.049,Exposed
+2022-11-01,Paralegals,1715,0.0421,Exposed
+2022-12-01,Paralegals,1816,0.0523,Exposed
+2023-01-01,Paralegals,1931,0.0449,Exposed
+2023-02-01,Paralegals,1777,0.0538,Exposed
+2023-03-01,Paralegals,1928,0.0596,Exposed
+2023-04-01,Paralegals,2075,0.0656,Exposed
+2023-05-01,Paralegals,1811,0.0708,Exposed
+2023-06-01,Paralegals,1811,0.0762,Exposed
+2023-07-01,Paralegals,1859,0.0773,Exposed
+2023-08-01,Paralegals,1803,0.083,Exposed
+2023-09-01,Paralegals,1832,0.095,Exposed
+2023-10-01,Paralegals,1742,0.0981,Exposed
+2023-11-01,Paralegals,1609,0.1016,Exposed
+2023-12-01,Paralegals,1809,0.1108,Exposed
+2024-01-01,Paralegals,1756,0.1209,Exposed
+2024-02-01,Paralegals,1917,0.1365,Exposed
+2024-03-01,Paralegals,1815,0.1457,Exposed
+2024-04-01,Paralegals,1862,0.1593,Exposed
+2024-05-01,Paralegals,1959,0.1669,Exposed
+2024-06-01,Paralegals,1942,0.182,Exposed
+2024-07-01,Paralegals,1903,0.1973,Exposed
+2024-08-01,Paralegals,1711,0.2076,Exposed
+2024-09-01,Paralegals,1851,0.2254,Exposed
+2024-10-01,Paralegals,1702,0.2361,Exposed
+2024-11-01,Paralegals,1737,0.253,Exposed
+2024-12-01,Paralegals,1596,0.2689,Exposed
+2025-01-01,Paralegals,1775,0.282,Exposed
+2025-02-01,Paralegals,1741,0.3053,Exposed
+2025-03-01,Paralegals,1724,0.3181,Exposed
+2025-04-01,Paralegals,1867,0.3367,Exposed
+2025-05-01,Paralegals,1859,0.3551,Exposed
+2025-06-01,Paralegals,1746,0.3713,Exposed
+2025-07-01,Paralegals,1835,0.3883,Exposed
+2025-08-01,Paralegals,1674,0.4009,Exposed
+2025-09-01,Paralegals,1655,0.4148,Exposed
+2025-10-01,Paralegals,1638,0.4308,Exposed
+2025-11-01,Paralegals,1566,0.4384,Exposed
+2025-12-01,Paralegals,1644,0.4528,Exposed
+2026-01-01,Paralegals,1623,0.4661,Exposed
+2026-02-01,Paralegals,1654,0.4795,Exposed
+2026-03-01,Paralegals,1811,0.4964,Exposed
+2026-04-01,Paralegals,1621,0.5019,Exposed
+2026-05-01,Paralegals,1538,0.5139,Exposed
+2026-06-01,Paralegals,1771,0.5299,Exposed
+2026-07-01,Paralegals,1790,0.5318,Exposed
+2026-08-01,Paralegals,1543,0.5441,Exposed
+2026-09-01,Paralegals,1425,0.5447,Exposed
+2026-10-01,Paralegals,1519,0.5544,Exposed
+2018-01-01,Bookkeeping Clerks,3334,0.0213,Exposed
+2018-02-01,Bookkeeping Clerks,3428,0.0159,Exposed
+2018-03-01,Bookkeeping Clerks,3380,0.0231,Exposed
+2018-04-01,Bookkeeping Clerks,3657,0.0238,Exposed
+2018-05-01,Bookkeeping Clerks,3555,0.0123,Exposed
+2018-06-01,Bookkeeping Clerks,3247,0.0149,Exposed
+2018-07-01,Bookkeeping Clerks,3388,0.0206,Exposed
+2018-08-01,Bookkeeping Clerks,3407,0.0188,Exposed
+2018-09-01,Bookkeeping Clerks,3056,0.02,Exposed
+2018-10-01,Bookkeeping Clerks,2989,0.0167,Exposed
+2018-11-01,Bookkeeping Clerks,3016,0.0236,Exposed
+2018-12-01,Bookkeeping Clerks,3194,0.0233,Exposed
+2019-01-01,Bookkeeping Clerks,3056,0.0204,Exposed
+2019-02-01,Bookkeeping Clerks,3444,0.0247,Exposed
+2019-03-01,Bookkeeping Clerks,3451,0.0221,Exposed
+2019-04-01,Bookkeeping Clerks,3724,0.0168,Exposed
+2019-05-01,Bookkeeping Clerks,3437,0.0217,Exposed
+2019-06-01,Bookkeeping Clerks,3589,0.0164,Exposed
+2019-07-01,Bookkeeping Clerks,3182,0.0238,Exposed
+2019-08-01,Bookkeeping Clerks,3287,0.0202,Exposed
+2019-09-01,Bookkeeping Clerks,3172,0.0197,Exposed
+2019-10-01,Bookkeeping Clerks,3055,0.0177,Exposed
+2019-11-01,Bookkeeping Clerks,3121,0.0254,Exposed
+2019-12-01,Bookkeeping Clerks,3289,0.0199,Exposed
+2020-01-01,Bookkeeping Clerks,3185,0.0189,Exposed
+2020-02-01,Bookkeeping Clerks,3126,0.0193,Exposed
+2020-03-01,Bookkeeping Clerks,2035,0.0229,Exposed
+2020-04-01,Bookkeeping Clerks,2201,0.0223,Exposed
+2020-05-01,Bookkeeping Clerks,2387,0.0226,Exposed
+2020-06-01,Bookkeeping Clerks,2450,0.0228,Exposed
+2020-07-01,Bookkeeping Clerks,2319,0.0298,Exposed
+2020-08-01,Bookkeeping Clerks,2367,0.0197,Exposed
+2020-09-01,Bookkeeping Clerks,2599,0.0194,Exposed
+2020-10-01,Bookkeeping Clerks,2618,0.0184,Exposed
+2020-11-01,Bookkeeping Clerks,2589,0.0243,Exposed
+2020-12-01,Bookkeeping Clerks,3028,0.0266,Exposed
+2021-01-01,Bookkeeping Clerks,3070,0.0219,Exposed
+2021-02-01,Bookkeeping Clerks,3018,0.0192,Exposed
+2021-03-01,Bookkeeping Clerks,3068,0.0196,Exposed
+2021-04-01,Bookkeeping Clerks,3319,0.0258,Exposed
+2021-05-01,Bookkeeping Clerks,3236,0.0266,Exposed
+2021-06-01,Bookkeeping Clerks,3382,0.0262,Exposed
+2021-07-01,Bookkeeping Clerks,3067,0.0218,Exposed
+2021-08-01,Bookkeeping Clerks,3005,0.0259,Exposed
+2021-09-01,Bookkeeping Clerks,2883,0.0261,Exposed
+2021-10-01,Bookkeeping Clerks,2951,0.0271,Exposed
+2021-11-01,Bookkeeping Clerks,2920,0.0305,Exposed
+2021-12-01,Bookkeeping Clerks,3010,0.0287,Exposed
+2022-01-01,Bookkeeping Clerks,2922,0.0314,Exposed
+2022-02-01,Bookkeeping Clerks,3049,0.0299,Exposed
+2022-03-01,Bookkeeping Clerks,3198,0.0319,Exposed
+2022-04-01,Bookkeeping Clerks,3375,0.0346,Exposed
+2022-05-01,Bookkeeping Clerks,3476,0.0276,Exposed
+2022-06-01,Bookkeeping Clerks,3127,0.0337,Exposed
+2022-07-01,Bookkeeping Clerks,2974,0.0348,Exposed
+2022-08-01,Bookkeeping Clerks,2913,0.036,Exposed
+2022-09-01,Bookkeeping Clerks,2760,0.0396,Exposed
+2022-10-01,Bookkeeping Clerks,2920,0.049,Exposed
+2022-11-01,Bookkeeping Clerks,2613,0.0421,Exposed
+2022-12-01,Bookkeeping Clerks,2832,0.0523,Exposed
+2023-01-01,Bookkeeping Clerks,2909,0.0449,Exposed
+2023-02-01,Bookkeeping Clerks,2874,0.0538,Exposed
+2023-03-01,Bookkeeping Clerks,3092,0.0596,Exposed
+2023-04-01,Bookkeeping Clerks,3103,0.0656,Exposed
+2023-05-01,Bookkeeping Clerks,3135,0.0708,Exposed
+2023-06-01,Bookkeeping Clerks,3160,0.0762,Exposed
+2023-07-01,Bookkeeping Clerks,2921,0.0773,Exposed
+2023-08-01,Bookkeeping Clerks,2717,0.083,Exposed
+2023-09-01,Bookkeeping Clerks,2683,0.095,Exposed
+2023-10-01,Bookkeeping Clerks,2720,0.0981,Exposed
+2023-11-01,Bookkeeping Clerks,2566,0.1016,Exposed
+2023-12-01,Bookkeeping Clerks,2683,0.1108,Exposed
+2024-01-01,Bookkeeping Clerks,2914,0.1209,Exposed
+2024-02-01,Bookkeeping Clerks,2907,0.1365,Exposed
+2024-03-01,Bookkeeping Clerks,3067,0.1457,Exposed
+2024-04-01,Bookkeeping Clerks,3048,0.1593,Exposed
+2024-05-01,Bookkeeping Clerks,3080,0.1669,Exposed
+2024-06-01,Bookkeeping Clerks,2780,0.182,Exposed
+2024-07-01,Bookkeeping Clerks,2791,0.1973,Exposed
+2024-08-01,Bookkeeping Clerks,2665,0.2076,Exposed
+2024-09-01,Bookkeeping Clerks,2521,0.2254,Exposed
+2024-10-01,Bookkeeping Clerks,2442,0.2361,Exposed
+2024-11-01,Bookkeeping Clerks,2590,0.253,Exposed
+2024-12-01,Bookkeeping Clerks,2493,0.2689,Exposed
+2025-01-01,Bookkeeping Clerks,2555,0.282,Exposed
+2025-02-01,Bookkeeping Clerks,2749,0.3053,Exposed
+2025-03-01,Bookkeeping Clerks,2901,0.3181,Exposed
+2025-04-01,Bookkeeping Clerks,2550,0.3367,Exposed
+2025-05-01,Bookkeeping Clerks,2609,0.3551,Exposed
+2025-06-01,Bookkeeping Clerks,2525,0.3713,Exposed
+2025-07-01,Bookkeeping Clerks,2592,0.3883,Exposed
+2025-08-01,Bookkeeping Clerks,2402,0.4009,Exposed
+2025-09-01,Bookkeeping Clerks,2348,0.4148,Exposed
+2025-10-01,Bookkeeping Clerks,2155,0.4308,Exposed
+2025-11-01,Bookkeeping Clerks,2161,0.4384,Exposed
+2025-12-01,Bookkeeping Clerks,2332,0.4528,Exposed
+2026-01-01,Bookkeeping Clerks,2403,0.4661,Exposed
+2026-02-01,Bookkeeping Clerks,2507,0.4795,Exposed
+2026-03-01,Bookkeeping Clerks,2496,0.4964,Exposed
+2026-04-01,Bookkeeping Clerks,2480,0.5019,Exposed
+2026-05-01,Bookkeeping Clerks,2429,0.5139,Exposed
+2026-06-01,Bookkeeping Clerks,2376,0.5299,Exposed
+2026-07-01,Bookkeeping Clerks,2262,0.5318,Exposed
+2026-08-01,Bookkeeping Clerks,1979,0.5441,Exposed
+2026-09-01,Bookkeeping Clerks,1885,0.5447,Exposed
+2026-10-01,Bookkeeping Clerks,2113,0.5544,Exposed
+2018-01-01,Graphic Designers,2134,0.0213,Exposed
+2018-02-01,Graphic Designers,1985,0.0159,Exposed
+2018-03-01,Graphic Designers,1961,0.0231,Exposed
+2018-04-01,Graphic Designers,2188,0.0238,Exposed
+2018-05-01,Graphic Designers,2241,0.0123,Exposed
+2018-06-01,Graphic Designers,2324,0.0149,Exposed
+2018-07-01,Graphic Designers,2177,0.0206,Exposed
+2018-08-01,Graphic Designers,2040,0.0188,Exposed
+2018-09-01,Graphic Designers,1920,0.02,Exposed
+2018-10-01,Graphic Designers,1968,0.0167,Exposed
+2018-11-01,Graphic Designers,1923,0.0236,Exposed
+2018-12-01,Graphic Designers,1896,0.0233,Exposed
+2019-01-01,Graphic Designers,2194,0.0204,Exposed
+2019-02-01,Graphic Designers,2274,0.0247,Exposed
+2019-03-01,Graphic Designers,2267,0.0221,Exposed
+2019-04-01,Graphic Designers,2106,0.0168,Exposed
+2019-05-01,Graphic Designers,2283,0.0217,Exposed
+2019-06-01,Graphic Designers,2262,0.0164,Exposed
+2019-07-01,Graphic Designers,2238,0.0238,Exposed
+2019-08-01,Graphic Designers,2277,0.0202,Exposed
+2019-09-01,Graphic Designers,2172,0.0197,Exposed
+2019-10-01,Graphic Designers,2175,0.0177,Exposed
+2019-11-01,Graphic Designers,2106,0.0254,Exposed
+2019-12-01,Graphic Designers,2079,0.0199,Exposed
+2020-01-01,Graphic Designers,1924,0.0189,Exposed
+2020-02-01,Graphic Designers,2119,0.0193,Exposed
+2020-03-01,Graphic Designers,1271,0.0229,Exposed
+2020-04-01,Graphic Designers,1393,0.0223,Exposed
+2020-05-01,Graphic Designers,1699,0.0226,Exposed
+2020-06-01,Graphic Designers,1769,0.0228,Exposed
+2020-07-01,Graphic Designers,1782,0.0298,Exposed
+2020-08-01,Graphic Designers,1754,0.0197,Exposed
+2020-09-01,Graphic Designers,1876,0.0194,Exposed
+2020-10-01,Graphic Designers,1843,0.0184,Exposed
+2020-11-01,Graphic Designers,1948,0.0243,Exposed
+2020-12-01,Graphic Designers,1893,0.0266,Exposed
+2021-01-01,Graphic Designers,2043,0.0219,Exposed
+2021-02-01,Graphic Designers,2035,0.0192,Exposed
+2021-03-01,Graphic Designers,2005,0.0196,Exposed
+2021-04-01,Graphic Designers,2141,0.0258,Exposed
+2021-05-01,Graphic Designers,2161,0.0266,Exposed
+2021-06-01,Graphic Designers,2316,0.0262,Exposed
+2021-07-01,Graphic Designers,2211,0.0218,Exposed
+2021-08-01,Graphic Designers,2121,0.0259,Exposed
+2021-09-01,Graphic Designers,2101,0.0261,Exposed
+2021-10-01,Graphic Designers,2048,0.0271,Exposed
+2021-11-01,Graphic Designers,1993,0.0305,Exposed
+2021-12-01,Graphic Designers,1909,0.0287,Exposed
+2022-01-01,Graphic Designers,2018,0.0314,Exposed
+2022-02-01,Graphic Designers,2034,0.0299,Exposed
+2022-03-01,Graphic Designers,2100,0.0319,Exposed
+2022-04-01,Graphic Designers,2301,0.0346,Exposed
+2022-05-01,Graphic Designers,2341,0.0276,Exposed
+2022-06-01,Graphic Designers,2114,0.0337,Exposed
+2022-07-01,Graphic Designers,2189,0.0348,Exposed
+2022-08-01,Graphic Designers,2212,0.036,Exposed
+2022-09-01,Graphic Designers,2151,0.0396,Exposed
+2022-10-01,Graphic Designers,2169,0.049,Exposed
+2022-11-01,Graphic Designers,2056,0.0421,Exposed
+2022-12-01,Graphic Designers,2016,0.0523,Exposed
+2023-01-01,Graphic Designers,2017,0.0449,Exposed
+2023-02-01,Graphic Designers,2213,0.0538,Exposed
+2023-03-01,Graphic Designers,2280,0.0596,Exposed
+2023-04-01,Graphic Designers,2398,0.0656,Exposed
+2023-05-01,Graphic Designers,2391,0.0708,Exposed
+2023-06-01,Graphic Designers,2240,0.0762,Exposed
+2023-07-01,Graphic Designers,2118,0.0773,Exposed
+2023-08-01,Graphic Designers,2130,0.083,Exposed
+2023-09-01,Graphic Designers,2087,0.095,Exposed
+2023-10-01,Graphic Designers,1989,0.0981,Exposed
+2023-11-01,Graphic Designers,1959,0.1016,Exposed
+2023-12-01,Graphic Designers,2081,0.1108,Exposed
+2024-01-01,Graphic Designers,2057,0.1209,Exposed
+2024-02-01,Graphic Designers,2087,0.1365,Exposed
+2024-03-01,Graphic Designers,2225,0.1457,Exposed
+2024-04-01,Graphic Designers,2230,0.1593,Exposed
+2024-05-01,Graphic Designers,2300,0.1669,Exposed
+2024-06-01,Graphic Designers,2261,0.182,Exposed
+2024-07-01,Graphic Designers,2115,0.1973,Exposed
+2024-08-01,Graphic Designers,2117,0.2076,Exposed
+2024-09-01,Graphic Designers,2253,0.2254,Exposed
+2024-10-01,Graphic Designers,1982,0.2361,Exposed
+2024-11-01,Graphic Designers,1849,0.253,Exposed
+2024-12-01,Graphic Designers,1839,0.2689,Exposed
+2025-01-01,Graphic Designers,2055,0.282,Exposed
+2025-02-01,Graphic Designers,2133,0.3053,Exposed
+2025-03-01,Graphic Designers,2151,0.3181,Exposed
+2025-04-01,Graphic Designers,2280,0.3367,Exposed
+2025-05-01,Graphic Designers,1984,0.3551,Exposed
+2025-06-01,Graphic Designers,2179,0.3713,Exposed
+2025-07-01,Graphic Designers,2204,0.3883,Exposed
+2025-08-01,Graphic Designers,1939,0.4009,Exposed
+2025-09-01,Graphic Designers,1930,0.4148,Exposed
+2025-10-01,Graphic Designers,1858,0.4308,Exposed
+2025-11-01,Graphic Designers,1828,0.4384,Exposed
+2025-12-01,Graphic Designers,1884,0.4528,Exposed
+2026-01-01,Graphic Designers,2085,0.4661,Exposed
+2026-02-01,Graphic Designers,2162,0.4795,Exposed
+2026-03-01,Graphic Designers,2034,0.4964,Exposed
+2026-04-01,Graphic Designers,2201,0.5019,Exposed
+2026-05-01,Graphic Designers,2050,0.5139,Exposed
+2026-06-01,Graphic Designers,2153,0.5299,Exposed
+2026-07-01,Graphic Designers,1939,0.5318,Exposed
+2026-08-01,Graphic Designers,1890,0.5441,Exposed
+2026-09-01,Graphic Designers,1864,0.5447,Exposed
+2026-10-01,Graphic Designers,2077,0.5544,Exposed
+2018-01-01,Software Developers,14048,0.0213,Complementary
+2018-02-01,Software Developers,13563,0.0159,Complementary
+2018-03-01,Software Developers,14542,0.0231,Complementary
+2018-04-01,Software Developers,14387,0.0238,Complementary
+2018-05-01,Software Developers,14169,0.0123,Complementary
+2018-06-01,Software Developers,14856,0.0149,Complementary
+2018-07-01,Software Developers,14357,0.0206,Complementary
+2018-08-01,Software Developers,14133,0.0188,Complementary
+2018-09-01,Software Developers,13569,0.02,Complementary
+2018-10-01,Software Developers,13612,0.0167,Complementary
+2018-11-01,Software Developers,13563,0.0236,Complementary
+2018-12-01,Software Developers,12823,0.0233,Complementary
+2019-01-01,Software Developers,14155,0.0204,Complementary
+2019-02-01,Software Developers,14076,0.0247,Complementary
+2019-03-01,Software Developers,14152,0.0221,Complementary
+2019-04-01,Software Developers,14828,0.0168,Complementary
+2019-05-01,Software Developers,15060,0.0217,Complementary
+2019-06-01,Software Developers,14733,0.0164,Complementary
+2019-07-01,Software Developers,15484,0.0238,Complementary
+2019-08-01,Software Developers,14376,0.0202,Complementary
+2019-09-01,Software Developers,14545,0.0197,Complementary
+2019-10-01,Software Developers,14500,0.0177,Complementary
+2019-11-01,Software Developers,14396,0.0254,Complementary
+2019-12-01,Software Developers,14511,0.0199,Complementary
+2020-01-01,Software Developers,14033,0.0189,Complementary
+2020-02-01,Software Developers,15059,0.0193,Complementary
+2020-03-01,Software Developers,10117,0.0229,Complementary
+2020-04-01,Software Developers,10526,0.0223,Complementary
+2020-05-01,Software Developers,11202,0.0226,Complementary
+2020-06-01,Software Developers,12217,0.0228,Complementary
+2020-07-01,Software Developers,12357,0.0298,Complementary
+2020-08-01,Software Developers,12705,0.0197,Complementary
+2020-09-01,Software Developers,13023,0.0194,Complementary
+2020-10-01,Software Developers,13589,0.0184,Complementary
+2020-11-01,Software Developers,14553,0.0243,Complementary
+2020-12-01,Software Developers,13956,0.0266,Complementary
+2021-01-01,Software Developers,14081,0.0219,Complementary
+2021-02-01,Software Developers,14154,0.0192,Complementary
+2021-03-01,Software Developers,15264,0.0196,Complementary
+2021-04-01,Software Developers,15916,0.0258,Complementary
+2021-05-01,Software Developers,15280,0.0266,Complementary
+2021-06-01,Software Developers,14304,0.0262,Complementary
+2021-07-01,Software Developers,14547,0.0218,Complementary
+2021-08-01,Software Developers,14938,0.0259,Complementary
+2021-09-01,Software Developers,14867,0.0261,Complementary
+2021-10-01,Software Developers,14753,0.0271,Complementary
+2021-11-01,Software Developers,14747,0.0305,Complementary
+2021-12-01,Software Developers,14467,0.0287,Complementary
+2022-01-01,Software Developers,15327,0.0314,Complementary
+2022-02-01,Software Developers,14964,0.0299,Complementary
+2022-03-01,Software Developers,15621,0.0319,Complementary
+2022-04-01,Software Developers,16582,0.0346,Complementary
+2022-05-01,Software Developers,15941,0.0276,Complementary
+2022-06-01,Software Developers,16709,0.0337,Complementary
+2022-07-01,Software Developers,16131,0.0348,Complementary
+2022-08-01,Software Developers,15580,0.036,Complementary
+2022-09-01,Software Developers,16037,0.0396,Complementary
+2022-10-01,Software Developers,15261,0.049,Complementary
+2022-11-01,Software Developers,16337,0.0421,Complementary
+2022-12-01,Software Developers,15534,0.0523,Complementary
+2023-01-01,Software Developers,15151,0.0449,Complementary
+2023-02-01,Software Developers,16322,0.0538,Complementary
+2023-03-01,Software Developers,16184,0.0596,Complementary
+2023-04-01,Software Developers,16564,0.0656,Complementary
+2023-05-01,Software Developers,17249,0.0708,Complementary
+2023-06-01,Software Developers,17128,0.0762,Complementary
+2023-07-01,Software Developers,16431,0.0773,Complementary
+2023-08-01,Software Developers,16839,0.083,Complementary
+2023-09-01,Software Developers,16379,0.095,Complementary
+2023-10-01,Software Developers,16108,0.0981,Complementary
+2023-11-01,Software Developers,15731,0.1016,Complementary
+2023-12-01,Software Developers,16613,0.1108,Complementary
+2024-01-01,Software Developers,15350,0.1209,Complementary
+2024-02-01,Software Developers,16403,0.1365,Complementary
+2024-03-01,Software Developers,16545,0.1457,Complementary
+2024-04-01,Software Developers,17580,0.1593,Complementary
+2024-05-01,Software Developers,17341,0.1669,Complementary
+2024-06-01,Software Developers,17344,0.182,Complementary
+2024-07-01,Software Developers,18408,0.1973,Complementary
+2024-08-01,Software Developers,17023,0.2076,Complementary
+2024-09-01,Software Developers,17247,0.2254,Complementary
+2024-10-01,Software Developers,16634,0.2361,Complementary
+2024-11-01,Software Developers,16382,0.253,Complementary
+2024-12-01,Software Developers,16146,0.2689,Complementary
+2025-01-01,Software Developers,16964,0.282,Complementary
+2025-02-01,Software Developers,18010,0.3053,Complementary
+2025-03-01,Software Developers,18527,0.3181,Complementary
+2025-04-01,Software Developers,17915,0.3367,Complementary
+2025-05-01,Software Developers,18445,0.3551,Complementary
+2025-06-01,Software Developers,17112,0.3713,Complementary
+2025-07-01,Software Developers,17198,0.3883,Complementary
+2025-08-01,Software Developers,17536,0.4009,Complementary
+2025-09-01,Software Developers,17064,0.4148,Complementary
+2025-10-01,Software Developers,16495,0.4308,Complementary
+2025-11-01,Software Developers,16731,0.4384,Complementary
+2025-12-01,Software Developers,16706,0.4528,Complementary
+2026-01-01,Software Developers,17621,0.4661,Complementary
+2026-02-01,Software Developers,17478,0.4795,Complementary
+2026-03-01,Software Developers,17590,0.4964,Complementary
+2026-04-01,Software Developers,17753,0.5019,Complementary
+2026-05-01,Software Developers,16204,0.5139,Complementary
+2026-06-01,Software Developers,17651,0.5299,Complementary
+2026-07-01,Software Developers,15256,0.5318,Complementary
+2026-08-01,Software Developers,15759,0.5441,Complementary
+2026-09-01,Software Developers,16545,0.5447,Complementary
+2026-10-01,Software Developers,16602,0.5544,Complementary
+2018-01-01,Data Scientists,3578,0.0213,Complementary
+2018-02-01,Data Scientists,3687,0.0159,Complementary
+2018-03-01,Data Scientists,4108,0.0231,Complementary
+2018-04-01,Data Scientists,3939,0.0238,Complementary
+2018-05-01,Data Scientists,4333,0.0123,Complementary
+2018-06-01,Data Scientists,3997,0.0149,Complementary
+2018-07-01,Data Scientists,4050,0.0206,Complementary
+2018-08-01,Data Scientists,4161,0.0188,Complementary
+2018-09-01,Data Scientists,3806,0.02,Complementary
+2018-10-01,Data Scientists,3618,0.0167,Complementary
+2018-11-01,Data Scientists,3746,0.0236,Complementary
+2018-12-01,Data Scientists,3822,0.0233,Complementary
+2019-01-01,Data Scientists,3705,0.0204,Complementary
+2019-02-01,Data Scientists,4063,0.0247,Complementary
+2019-03-01,Data Scientists,4068,0.0221,Complementary
+2019-04-01,Data Scientists,4373,0.0168,Complementary
+2019-05-01,Data Scientists,4287,0.0217,Complementary
+2019-06-01,Data Scientists,4240,0.0164,Complementary
+2019-07-01,Data Scientists,4311,0.0238,Complementary
+2019-08-01,Data Scientists,4333,0.0202,Complementary
+2019-09-01,Data Scientists,4340,0.0197,Complementary
+2019-10-01,Data Scientists,4085,0.0177,Complementary
+2019-11-01,Data Scientists,4006,0.0254,Complementary
+2019-12-01,Data Scientists,4359,0.0199,Complementary
+2020-01-01,Data Scientists,4132,0.0189,Complementary
+2020-02-01,Data Scientists,4054,0.0193,Complementary
+2020-03-01,Data Scientists,3174,0.0229,Complementary
+2020-04-01,Data Scientists,3478,0.0223,Complementary
+2020-05-01,Data Scientists,3406,0.0226,Complementary
+2020-06-01,Data Scientists,3744,0.0228,Complementary
+2020-07-01,Data Scientists,3888,0.0298,Complementary
+2020-08-01,Data Scientists,3903,0.0197,Complementary
+2020-09-01,Data Scientists,4027,0.0194,Complementary
+2020-10-01,Data Scientists,3841,0.0184,Complementary
+2020-11-01,Data Scientists,4325,0.0243,Complementary
+2020-12-01,Data Scientists,4307,0.0266,Complementary
+2021-01-01,Data Scientists,4318,0.0219,Complementary
+2021-02-01,Data Scientists,4572,0.0192,Complementary
+2021-03-01,Data Scientists,4854,0.0196,Complementary
+2021-04-01,Data Scientists,5001,0.0258,Complementary
+2021-05-01,Data Scientists,4963,0.0266,Complementary
+2021-06-01,Data Scientists,4678,0.0262,Complementary
+2021-07-01,Data Scientists,4733,0.0218,Complementary
+2021-08-01,Data Scientists,4832,0.0259,Complementary
+2021-09-01,Data Scientists,4658,0.0261,Complementary
+2021-10-01,Data Scientists,4615,0.0271,Complementary
+2021-11-01,Data Scientists,4697,0.0305,Complementary
+2021-12-01,Data Scientists,4502,0.0287,Complementary
+2022-01-01,Data Scientists,4473,0.0314,Complementary
+2022-02-01,Data Scientists,4666,0.0299,Complementary
+2022-03-01,Data Scientists,5124,0.0319,Complementary
+2022-04-01,Data Scientists,5113,0.0346,Complementary
+2022-05-01,Data Scientists,5290,0.0276,Complementary
+2022-06-01,Data Scientists,5329,0.0337,Complementary
+2022-07-01,Data Scientists,4991,0.0348,Complementary
+2022-08-01,Data Scientists,5097,0.036,Complementary
+2022-09-01,Data Scientists,4925,0.0396,Complementary
+2022-10-01,Data Scientists,4724,0.049,Complementary
+2022-11-01,Data Scientists,5193,0.0421,Complementary
+2022-12-01,Data Scientists,4924,0.0523,Complementary
+2023-01-01,Data Scientists,4731,0.0449,Complementary
+2023-02-01,Data Scientists,5046,0.0538,Complementary
+2023-03-01,Data Scientists,5209,0.0596,Complementary
+2023-04-01,Data Scientists,5538,0.0656,Complementary
+2023-05-01,Data Scientists,5524,0.0708,Complementary
+2023-06-01,Data Scientists,5471,0.0762,Complementary
+2023-07-01,Data Scientists,5666,0.0773,Complementary
+2023-08-01,Data Scientists,5498,0.083,Complementary
+2023-09-01,Data Scientists,5354,0.095,Complementary
+2023-10-01,Data Scientists,5261,0.0981,Complementary
+2023-11-01,Data Scientists,5344,0.1016,Complementary
+2023-12-01,Data Scientists,4966,0.1108,Complementary
+2024-01-01,Data Scientists,5459,0.1209,Complementary
+2024-02-01,Data Scientists,5222,0.1365,Complementary
+2024-03-01,Data Scientists,5887,0.1457,Complementary
+2024-04-01,Data Scientists,6111,0.1593,Complementary
+2024-05-01,Data Scientists,6454,0.1669,Complementary
+2024-06-01,Data Scientists,6469,0.182,Complementary
+2024-07-01,Data Scientists,6261,0.1973,Complementary
+2024-08-01,Data Scientists,6026,0.2076,Complementary
+2024-09-01,Data Scientists,6301,0.2254,Complementary
+2024-10-01,Data Scientists,5990,0.2361,Complementary
+2024-11-01,Data Scientists,6025,0.253,Complementary
+2024-12-01,Data Scientists,6246,0.2689,Complementary
+2025-01-01,Data Scientists,6135,0.282,Complementary
+2025-02-01,Data Scientists,6813,0.3053,Complementary
+2025-03-01,Data Scientists,6925,0.3181,Complementary
+2025-04-01,Data Scientists,6595,0.3367,Complementary
+2025-05-01,Data Scientists,7345,0.3551,Complementary
+2025-06-01,Data Scientists,7165,0.3713,Complementary
+2025-07-01,Data Scientists,6874,0.3883,Complementary
+2025-08-01,Data Scientists,6615,0.4009,Complementary
+2025-09-01,Data Scientists,6478,0.4148,Complementary
+2025-10-01,Data Scientists,6527,0.4308,Complementary
+2025-11-01,Data Scientists,6812,0.4384,Complementary
+2025-12-01,Data Scientists,6537,0.4528,Complementary
+2026-01-01,Data Scientists,7192,0.4661,Complementary
+2026-02-01,Data Scientists,6909,0.4795,Complementary
+2026-03-01,Data Scientists,7458,0.4964,Complementary
+2026-04-01,Data Scientists,7501,0.5019,Complementary
+2026-05-01,Data Scientists,8352,0.5139,Complementary
+2026-06-01,Data Scientists,7132,0.5299,Complementary
+2026-07-01,Data Scientists,7822,0.5318,Complementary
+2026-08-01,Data Scientists,7288,0.5441,Complementary
+2026-09-01,Data Scientists,7263,0.5447,Complementary
+2026-10-01,Data Scientists,7244,0.5544,Complementary
+2018-01-01,ML Engineers,921,0.0213,Complementary
+2018-02-01,ML Engineers,903,0.0159,Complementary
+2018-03-01,ML Engineers,1018,0.0231,Complementary
+2018-04-01,ML Engineers,950,0.0238,Complementary
+2018-05-01,ML Engineers,1019,0.0123,Complementary
+2018-06-01,ML Engineers,937,0.0149,Complementary
+2018-07-01,ML Engineers,972,0.0206,Complementary
+2018-08-01,ML Engineers,902,0.0188,Complementary
+2018-09-01,ML Engineers,956,0.02,Complementary
+2018-10-01,ML Engineers,1005,0.0167,Complementary
+2018-11-01,ML Engineers,930,0.0236,Complementary
+2018-12-01,ML Engineers,943,0.0233,Complementary
+2019-01-01,ML Engineers,918,0.0204,Complementary
+2019-02-01,ML Engineers,1018,0.0247,Complementary
+2019-03-01,ML Engineers,965,0.0221,Complementary
+2019-04-01,ML Engineers,1008,0.0168,Complementary
+2019-05-01,ML Engineers,1097,0.0217,Complementary
+2019-06-01,ML Engineers,1167,0.0164,Complementary
+2019-07-01,ML Engineers,1289,0.0238,Complementary
+2019-08-01,ML Engineers,1062,0.0202,Complementary
+2019-09-01,ML Engineers,1174,0.0197,Complementary
+2019-10-01,ML Engineers,1106,0.0177,Complementary
+2019-11-01,ML Engineers,1072,0.0254,Complementary
+2019-12-01,ML Engineers,1105,0.0199,Complementary
+2020-01-01,ML Engineers,1094,0.0189,Complementary
+2020-02-01,ML Engineers,1124,0.0193,Complementary
+2020-03-01,ML Engineers,844,0.0229,Complementary
+2020-04-01,ML Engineers,869,0.0223,Complementary
+2020-05-01,ML Engineers,910,0.0226,Complementary
+2020-06-01,ML Engineers,1048,0.0228,Complementary
+2020-07-01,ML Engineers,1016,0.0298,Complementary
+2020-08-01,ML Engineers,1009,0.0197,Complementary
+2020-09-01,ML Engineers,1065,0.0194,Complementary
+2020-10-01,ML Engineers,1150,0.0184,Complementary
+2020-11-01,ML Engineers,1173,0.0243,Complementary
+2020-12-01,ML Engineers,1148,0.0266,Complementary
+2021-01-01,ML Engineers,1284,0.0219,Complementary
+2021-02-01,ML Engineers,1313,0.0192,Complementary
+2021-03-01,ML Engineers,1285,0.0196,Complementary
+2021-04-01,ML Engineers,1351,0.0258,Complementary
+2021-05-01,ML Engineers,1391,0.0266,Complementary
+2021-06-01,ML Engineers,1383,0.0262,Complementary
+2021-07-01,ML Engineers,1335,0.0218,Complementary
+2021-08-01,ML Engineers,1347,0.0259,Complementary
+2021-09-01,ML Engineers,1331,0.0261,Complementary
+2021-10-01,ML Engineers,1210,0.0271,Complementary
+2021-11-01,ML Engineers,1330,0.0305,Complementary
+2021-12-01,ML Engineers,1181,0.0287,Complementary
+2022-01-01,ML Engineers,1249,0.0314,Complementary
+2022-02-01,ML Engineers,1448,0.0299,Complementary
+2022-03-01,ML Engineers,1493,0.0319,Complementary
+2022-04-01,ML Engineers,1591,0.0346,Complementary
+2022-05-01,ML Engineers,1473,0.0276,Complementary
+2022-06-01,ML Engineers,1405,0.0337,Complementary
+2022-07-01,ML Engineers,1448,0.0348,Complementary
+2022-08-01,ML Engineers,1446,0.036,Complementary
+2022-09-01,ML Engineers,1424,0.0396,Complementary
+2022-10-01,ML Engineers,1558,0.049,Complementary
+2022-11-01,ML Engineers,1416,0.0421,Complementary
+2022-12-01,ML Engineers,1524,0.0523,Complementary
+2023-01-01,ML Engineers,1423,0.0449,Complementary
+2023-02-01,ML Engineers,1617,0.0538,Complementary
+2023-03-01,ML Engineers,1638,0.0596,Complementary
+2023-04-01,ML Engineers,1612,0.0656,Complementary
+2023-05-01,ML Engineers,1686,0.0708,Complementary
+2023-06-01,ML Engineers,1690,0.0762,Complementary
+2023-07-01,ML Engineers,1683,0.0773,Complementary
+2023-08-01,ML Engineers,1861,0.083,Complementary
+2023-09-01,ML Engineers,1654,0.095,Complementary
+2023-10-01,ML Engineers,1614,0.0981,Complementary
+2023-11-01,ML Engineers,1477,0.1016,Complementary
+2023-12-01,ML Engineers,1650,0.1108,Complementary
+2024-01-01,ML Engineers,1767,0.1209,Complementary
+2024-02-01,ML Engineers,1799,0.1365,Complementary
+2024-03-01,ML Engineers,2098,0.1457,Complementary
+2024-04-01,ML Engineers,2027,0.1593,Complementary
+2024-05-01,ML Engineers,2241,0.1669,Complementary
+2024-06-01,ML Engineers,2114,0.182,Complementary
+2024-07-01,ML Engineers,2152,0.1973,Complementary
+2024-08-01,ML Engineers,2136,0.2076,Complementary
+2024-09-01,ML Engineers,2188,0.2254,Complementary
+2024-10-01,ML Engineers,2404,0.2361,Complementary
+2024-11-01,ML Engineers,1922,0.253,Complementary
+2024-12-01,ML Engineers,1974,0.2689,Complementary
+2025-01-01,ML Engineers,2260,0.282,Complementary
+2025-02-01,ML Engineers,2493,0.3053,Complementary
+2025-03-01,ML Engineers,2673,0.3181,Complementary
+2025-04-01,ML Engineers,2724,0.3367,Complementary
+2025-05-01,ML Engineers,2718,0.3551,Complementary
+2025-06-01,ML Engineers,2934,0.3713,Complementary
+2025-07-01,ML Engineers,2924,0.3883,Complementary
+2025-08-01,ML Engineers,2811,0.4009,Complementary
+2025-09-01,ML Engineers,2918,0.4148,Complementary
+2025-10-01,ML Engineers,2831,0.4308,Complementary
+2025-11-01,ML Engineers,2724,0.4384,Complementary
+2025-12-01,ML Engineers,3010,0.4528,Complementary
+2026-01-01,ML Engineers,3068,0.4661,Complementary
+2026-02-01,ML Engineers,3168,0.4795,Complementary
+2026-03-01,ML Engineers,3606,0.4964,Complementary
+2026-04-01,ML Engineers,2905,0.5019,Complementary
+2026-05-01,ML Engineers,3152,0.5139,Complementary
+2026-06-01,ML Engineers,3218,0.5299,Complementary
+2026-07-01,ML Engineers,3310,0.5318,Complementary
+2026-08-01,ML Engineers,3306,0.5441,Complementary
+2026-09-01,ML Engineers,3054,0.5447,Complementary
+2026-10-01,ML Engineers,3201,0.5544,Complementary
+2018-01-01,Registered Nurses,20663,0.0213,Low exposure
+2018-02-01,Registered Nurses,22192,0.0159,Low exposure
+2018-03-01,Registered Nurses,22137,0.0231,Low exposure
+2018-04-01,Registered Nurses,21561,0.0238,Low exposure
+2018-05-01,Registered Nurses,21082,0.0123,Low exposure
+2018-06-01,Registered Nurses,20740,0.0149,Low exposure
+2018-07-01,Registered Nurses,20261,0.0206,Low exposure
+2018-08-01,Registered Nurses,20600,0.0188,Low exposure
+2018-09-01,Registered Nurses,19752,0.02,Low exposure
+2018-10-01,Registered Nurses,20172,0.0167,Low exposure
+2018-11-01,Registered Nurses,19635,0.0236,Low exposure
+2018-12-01,Registered Nurses,20360,0.0233,Low exposure
+2019-01-01,Registered Nurses,21149,0.0204,Low exposure
+2019-02-01,Registered Nurses,22078,0.0247,Low exposure
+2019-03-01,Registered Nurses,22299,0.0221,Low exposure
+2019-04-01,Registered Nurses,21386,0.0168,Low exposure
+2019-05-01,Registered Nurses,22375,0.0217,Low exposure
+2019-06-01,Registered Nurses,21521,0.0164,Low exposure
+2019-07-01,Registered Nurses,22233,0.0238,Low exposure
+2019-08-01,Registered Nurses,21829,0.0202,Low exposure
+2019-09-01,Registered Nurses,21066,0.0197,Low exposure
+2019-10-01,Registered Nurses,21772,0.0177,Low exposure
+2019-11-01,Registered Nurses,21771,0.0254,Low exposure
+2019-12-01,Registered Nurses,21927,0.0199,Low exposure
+2020-01-01,Registered Nurses,21696,0.0189,Low exposure
+2020-02-01,Registered Nurses,22724,0.0193,Low exposure
+2020-03-01,Registered Nurses,19023,0.0229,Low exposure
+2020-04-01,Registered Nurses,19438,0.0223,Low exposure
+2020-05-01,Registered Nurses,20264,0.0226,Low exposure
+2020-06-01,Registered Nurses,20649,0.0228,Low exposure
+2020-07-01,Registered Nurses,20571,0.0298,Low exposure
+2020-08-01,Registered Nurses,19473,0.0197,Low exposure
+2020-09-01,Registered Nurses,19905,0.0194,Low exposure
+2020-10-01,Registered Nurses,21581,0.0184,Low exposure
+2020-11-01,Registered Nurses,21487,0.0243,Low exposure
+2020-12-01,Registered Nurses,21739,0.0266,Low exposure
+2021-01-01,Registered Nurses,22171,0.0219,Low exposure
+2021-02-01,Registered Nurses,22379,0.0192,Low exposure
+2021-03-01,Registered Nurses,22589,0.0196,Low exposure
+2021-04-01,Registered Nurses,22321,0.0258,Low exposure
+2021-05-01,Registered Nurses,22231,0.0266,Low exposure
+2021-06-01,Registered Nurses,21931,0.0262,Low exposure
+2021-07-01,Registered Nurses,21620,0.0218,Low exposure
+2021-08-01,Registered Nurses,23112,0.0259,Low exposure
+2021-09-01,Registered Nurses,22078,0.0261,Low exposure
+2021-10-01,Registered Nurses,22265,0.0271,Low exposure
+2021-11-01,Registered Nurses,21539,0.0305,Low exposure
+2021-12-01,Registered Nurses,21564,0.0287,Low exposure
+2022-01-01,Registered Nurses,21687,0.0314,Low exposure
+2022-02-01,Registered Nurses,21311,0.0299,Low exposure
+2022-03-01,Registered Nurses,22721,0.0319,Low exposure
+2022-04-01,Registered Nurses,22709,0.0346,Low exposure
+2022-05-01,Registered Nurses,22724,0.0276,Low exposure
+2022-06-01,Registered Nurses,22830,0.0337,Low exposure
+2022-07-01,Registered Nurses,23351,0.0348,Low exposure
+2022-08-01,Registered Nurses,22203,0.036,Low exposure
+2022-09-01,Registered Nurses,22475,0.0396,Low exposure
+2022-10-01,Registered Nurses,22704,0.049,Low exposure
+2022-11-01,Registered Nurses,22763,0.0421,Low exposure
+2022-12-01,Registered Nurses,22553,0.0523,Low exposure
+2023-01-01,Registered Nurses,23320,0.0449,Low exposure
+2023-02-01,Registered Nurses,24117,0.0538,Low exposure
+2023-03-01,Registered Nurses,23895,0.0596,Low exposure
+2023-04-01,Registered Nurses,24514,0.0656,Low exposure
+2023-05-01,Registered Nurses,24435,0.0708,Low exposure
+2023-06-01,Registered Nurses,23481,0.0762,Low exposure
+2023-07-01,Registered Nurses,23046,0.0773,Low exposure
+2023-08-01,Registered Nurses,22590,0.083,Low exposure
+2023-09-01,Registered Nurses,22649,0.095,Low exposure
+2023-10-01,Registered Nurses,22424,0.0981,Low exposure
+2023-11-01,Registered Nurses,22205,0.1016,Low exposure
+2023-12-01,Registered Nurses,23391,0.1108,Low exposure
+2024-01-01,Registered Nurses,24109,0.1209,Low exposure
+2024-02-01,Registered Nurses,24519,0.1365,Low exposure
+2024-03-01,Registered Nurses,25402,0.1457,Low exposure
+2024-04-01,Registered Nurses,25815,0.1593,Low exposure
+2024-05-01,Registered Nurses,24615,0.1669,Low exposure
+2024-06-01,Registered Nurses,25556,0.182,Low exposure
+2024-07-01,Registered Nurses,24429,0.1973,Low exposure
+2024-08-01,Registered Nurses,24936,0.2076,Low exposure
+2024-09-01,Registered Nurses,24611,0.2254,Low exposure
+2024-10-01,Registered Nurses,24244,0.2361,Low exposure
+2024-11-01,Registered Nurses,23262,0.253,Low exposure
+2024-12-01,Registered Nurses,23910,0.2689,Low exposure
+2025-01-01,Registered Nurses,24149,0.282,Low exposure
+2025-02-01,Registered Nurses,26331,0.3053,Low exposure
+2025-03-01,Registered Nurses,26779,0.3181,Low exposure
+2025-04-01,Registered Nurses,25514,0.3367,Low exposure
+2025-05-01,Registered Nurses,26430,0.3551,Low exposure
+2025-06-01,Registered Nurses,25207,0.3713,Low exposure
+2025-07-01,Registered Nurses,24620,0.3883,Low exposure
+2025-08-01,Registered Nurses,25187,0.4009,Low exposure
+2025-09-01,Registered Nurses,24417,0.4148,Low exposure
+2025-10-01,Registered Nurses,25247,0.4308,Low exposure
+2025-11-01,Registered Nurses,24239,0.4384,Low exposure
+2025-12-01,Registered Nurses,25404,0.4528,Low exposure
+2026-01-01,Registered Nurses,25802,0.4661,Low exposure
+2026-02-01,Registered Nurses,26569,0.4795,Low exposure
+2026-03-01,Registered Nurses,26398,0.4964,Low exposure
+2026-04-01,Registered Nurses,26025,0.5019,Low exposure
+2026-05-01,Registered Nurses,25948,0.5139,Low exposure
+2026-06-01,Registered Nurses,25121,0.5299,Low exposure
+2026-07-01,Registered Nurses,25227,0.5318,Low exposure
+2026-08-01,Registered Nurses,24739,0.5441,Low exposure
+2026-09-01,Registered Nurses,24506,0.5447,Low exposure
+2026-10-01,Registered Nurses,25323,0.5544,Low exposure
+2018-01-01,Electricians,6350,0.0213,Low exposure
+2018-02-01,Electricians,6056,0.0159,Low exposure
+2018-03-01,Electricians,6304,0.0231,Low exposure
+2018-04-01,Electricians,6424,0.0238,Low exposure
+2018-05-01,Electricians,6601,0.0123,Low exposure
+2018-06-01,Electricians,6712,0.0149,Low exposure
+2018-07-01,Electricians,7200,0.0206,Low exposure
+2018-08-01,Electricians,6892,0.0188,Low exposure
+2018-09-01,Electricians,6556,0.02,Low exposure
+2018-10-01,Electricians,6637,0.0167,Low exposure
+2018-11-01,Electricians,5916,0.0236,Low exposure
+2018-12-01,Electricians,5860,0.0233,Low exposure
+2019-01-01,Electricians,6266,0.0204,Low exposure
+2019-02-01,Electricians,6349,0.0247,Low exposure
+2019-03-01,Electricians,6508,0.0221,Low exposure
+2019-04-01,Electricians,6377,0.0168,Low exposure
+2019-05-01,Electricians,6827,0.0217,Low exposure
+2019-06-01,Electricians,7381,0.0164,Low exposure
+2019-07-01,Electricians,7360,0.0238,Low exposure
+2019-08-01,Electricians,7252,0.0202,Low exposure
+2019-09-01,Electricians,7007,0.0197,Low exposure
+2019-10-01,Electricians,6916,0.0177,Low exposure
+2019-11-01,Electricians,6313,0.0254,Low exposure
+2019-12-01,Electricians,6499,0.0199,Low exposure
+2020-01-01,Electricians,6474,0.0189,Low exposure
+2020-02-01,Electricians,6130,0.0193,Low exposure
+2020-03-01,Electricians,4548,0.0229,Low exposure
+2020-04-01,Electricians,4978,0.0223,Low exposure
+2020-05-01,Electricians,5418,0.0226,Low exposure
+2020-06-01,Electricians,5832,0.0228,Low exposure
+2020-07-01,Electricians,5725,0.0298,Low exposure
+2020-08-01,Electricians,6309,0.0197,Low exposure
+2020-09-01,Electricians,6432,0.0194,Low exposure
+2020-10-01,Electricians,6372,0.0184,Low exposure
+2020-11-01,Electricians,6146,0.0243,Low exposure
+2020-12-01,Electricians,6315,0.0266,Low exposure
+2021-01-01,Electricians,6577,0.0219,Low exposure
+2021-02-01,Electricians,5881,0.0192,Low exposure
+2021-03-01,Electricians,6466,0.0196,Low exposure
+2021-04-01,Electricians,6510,0.0258,Low exposure
+2021-05-01,Electricians,7068,0.0266,Low exposure
+2021-06-01,Electricians,6962,0.0262,Low exposure
+2021-07-01,Electricians,7251,0.0218,Low exposure
+2021-08-01,Electricians,7366,0.0259,Low exposure
+2021-09-01,Electricians,7482,0.0261,Low exposure
+2021-10-01,Electricians,6910,0.0271,Low exposure
+2021-11-01,Electricians,6742,0.0305,Low exposure
+2021-12-01,Electricians,6200,0.0287,Low exposure
+2022-01-01,Electricians,6587,0.0314,Low exposure
+2022-02-01,Electricians,6366,0.0299,Low exposure
+2022-03-01,Electricians,6725,0.0319,Low exposure
+2022-04-01,Electricians,7054,0.0346,Low exposure
+2022-05-01,Electricians,7092,0.0276,Low exposure
+2022-06-01,Electricians,7540,0.0337,Low exposure
+2022-07-01,Electricians,7644,0.0348,Low exposure
+2022-08-01,Electricians,7397,0.036,Low exposure
+2022-09-01,Electricians,6879,0.0396,Low exposure
+2022-10-01,Electricians,7147,0.049,Low exposure
+2022-11-01,Electricians,7027,0.0421,Low exposure
+2022-12-01,Electricians,6524,0.0523,Low exposure
+2023-01-01,Electricians,6539,0.0449,Low exposure
+2023-02-01,Electricians,7020,0.0538,Low exposure
+2023-03-01,Electricians,7109,0.0596,Low exposure
+2023-04-01,Electricians,7342,0.0656,Low exposure
+2023-05-01,Electricians,7848,0.0708,Low exposure
+2023-06-01,Electricians,7697,0.0762,Low exposure
+2023-07-01,Electricians,7856,0.0773,Low exposure
+2023-08-01,Electricians,8172,0.083,Low exposure
+2023-09-01,Electricians,7341,0.095,Low exposure
+2023-10-01,Electricians,6945,0.0981,Low exposure
+2023-11-01,Electricians,7008,0.1016,Low exposure
+2023-12-01,Electricians,7027,0.1108,Low exposure
+2024-01-01,Electricians,6832,0.1209,Low exposure
+2024-02-01,Electricians,6804,0.1365,Low exposure
+2024-03-01,Electricians,7602,0.1457,Low exposure
+2024-04-01,Electricians,7584,0.1593,Low exposure
+2024-05-01,Electricians,7624,0.1669,Low exposure
+2024-06-01,Electricians,8076,0.182,Low exposure
+2024-07-01,Electricians,8045,0.1973,Low exposure
+2024-08-01,Electricians,7981,0.2076,Low exposure
+2024-09-01,Electricians,8104,0.2254,Low exposure
+2024-10-01,Electricians,7496,0.2361,Low exposure
+2024-11-01,Electricians,7444,0.253,Low exposure
+2024-12-01,Electricians,7447,0.2689,Low exposure
+2025-01-01,Electricians,7285,0.282,Low exposure
+2025-02-01,Electricians,7339,0.3053,Low exposure
+2025-03-01,Electricians,7436,0.3181,Low exposure
+2025-04-01,Electricians,7630,0.3367,Low exposure
+2025-05-01,Electricians,8027,0.3551,Low exposure
+2025-06-01,Electricians,8047,0.3713,Low exposure
+2025-07-01,Electricians,8287,0.3883,Low exposure
+2025-08-01,Electricians,7766,0.4009,Low exposure
+2025-09-01,Electricians,8072,0.4148,Low exposure
+2025-10-01,Electricians,7605,0.4308,Low exposure
+2025-11-01,Electricians,7517,0.4384,Low exposure
+2025-12-01,Electricians,7124,0.4528,Low exposure
+2026-01-01,Electricians,7652,0.4661,Low exposure
+2026-02-01,Electricians,7697,0.4795,Low exposure
+2026-03-01,Electricians,7867,0.4964,Low exposure
+2026-04-01,Electricians,7422,0.5019,Low exposure
+2026-05-01,Electricians,8126,0.5139,Low exposure
+2026-06-01,Electricians,8157,0.5299,Low exposure
+2026-07-01,Electricians,7736,0.5318,Low exposure
+2026-08-01,Electricians,7946,0.5441,Low exposure
+2026-09-01,Electricians,7870,0.5447,Low exposure
+2026-10-01,Electricians,7811,0.5544,Low exposure
+2018-01-01,Truck Drivers,11538,0.0213,Low exposure
+2018-02-01,Truck Drivers,11652,0.0159,Low exposure
+2018-03-01,Truck Drivers,12275,0.0231,Low exposure
+2018-04-01,Truck Drivers,12660,0.0238,Low exposure
+2018-05-01,Truck Drivers,11407,0.0123,Low exposure
+2018-06-01,Truck Drivers,12343,0.0149,Low exposure
+2018-07-01,Truck Drivers,12367,0.0206,Low exposure
+2018-08-01,Truck Drivers,11602,0.0188,Low exposure
+2018-09-01,Truck Drivers,11672,0.02,Low exposure
+2018-10-01,Truck Drivers,11780,0.0167,Low exposure
+2018-11-01,Truck Drivers,10880,0.0236,Low exposure
+2018-12-01,Truck Drivers,11276,0.0233,Low exposure
+2019-01-01,Truck Drivers,11038,0.0204,Low exposure
+2019-02-01,Truck Drivers,11559,0.0247,Low exposure
+2019-03-01,Truck Drivers,12461,0.0221,Low exposure
+2019-04-01,Truck Drivers,11998,0.0168,Low exposure
+2019-05-01,Truck Drivers,12578,0.0217,Low exposure
+2019-06-01,Truck Drivers,11991,0.0164,Low exposure
+2019-07-01,Truck Drivers,13297,0.0238,Low exposure
+2019-08-01,Truck Drivers,12754,0.0202,Low exposure
+2019-09-01,Truck Drivers,12211,0.0197,Low exposure
+2019-10-01,Truck Drivers,12311,0.0177,Low exposure
+2019-11-01,Truck Drivers,11276,0.0254,Low exposure
+2019-12-01,Truck Drivers,11830,0.0199,Low exposure
+2020-01-01,Truck Drivers,11332,0.0189,Low exposure
+2020-02-01,Truck Drivers,11531,0.0193,Low exposure
+2020-03-01,Truck Drivers,7867,0.0229,Low exposure
+2020-04-01,Truck Drivers,8728,0.0223,Low exposure
+2020-05-01,Truck Drivers,9710,0.0226,Low exposure
+2020-06-01,Truck Drivers,9975,0.0228,Low exposure
+2020-07-01,Truck Drivers,10316,0.0298,Low exposure
+2020-08-01,Truck Drivers,10379,0.0197,Low exposure
+2020-09-01,Truck Drivers,10673,0.0194,Low exposure
+2020-10-01,Truck Drivers,10660,0.0184,Low exposure
+2020-11-01,Truck Drivers,11759,0.0243,Low exposure
+2020-12-01,Truck Drivers,10753,0.0266,Low exposure
+2021-01-01,Truck Drivers,11540,0.0219,Low exposure
+2021-02-01,Truck Drivers,11553,0.0192,Low exposure
+2021-03-01,Truck Drivers,11336,0.0196,Low exposure
+2021-04-01,Truck Drivers,12510,0.0258,Low exposure
+2021-05-01,Truck Drivers,12375,0.0266,Low exposure
+2021-06-01,Truck Drivers,12437,0.0262,Low exposure
+2021-07-01,Truck Drivers,12123,0.0218,Low exposure
+2021-08-01,Truck Drivers,12048,0.0259,Low exposure
+2021-09-01,Truck Drivers,11806,0.0261,Low exposure
+2021-10-01,Truck Drivers,11688,0.0271,Low exposure
+2021-11-01,Truck Drivers,11645,0.0305,Low exposure
+2021-12-01,Truck Drivers,11035,0.0287,Low exposure
+2022-01-01,Truck Drivers,10809,0.0314,Low exposure
+2022-02-01,Truck Drivers,11557,0.0299,Low exposure
+2022-03-01,Truck Drivers,12193,0.0319,Low exposure
+2022-04-01,Truck Drivers,12451,0.0346,Low exposure
+2022-05-01,Truck Drivers,12871,0.0276,Low exposure
+2022-06-01,Truck Drivers,12540,0.0337,Low exposure
+2022-07-01,Truck Drivers,12078,0.0348,Low exposure
+2022-08-01,Truck Drivers,11763,0.036,Low exposure
+2022-09-01,Truck Drivers,11194,0.0396,Low exposure
+2022-10-01,Truck Drivers,11784,0.049,Low exposure
+2022-11-01,Truck Drivers,11364,0.0421,Low exposure
+2022-12-01,Truck Drivers,11313,0.0523,Low exposure
+2023-01-01,Truck Drivers,10577,0.0449,Low exposure
+2023-02-01,Truck Drivers,11380,0.0538,Low exposure
+2023-03-01,Truck Drivers,12428,0.0596,Low exposure
+2023-04-01,Truck Drivers,12147,0.0656,Low exposure
+2023-05-01,Truck Drivers,12676,0.0708,Low exposure
+2023-06-01,Truck Drivers,12110,0.0762,Low exposure
+2023-07-01,Truck Drivers,12989,0.0773,Low exposure
+2023-08-01,Truck Drivers,12188,0.083,Low exposure
+2023-09-01,Truck Drivers,11846,0.095,Low exposure
+2023-10-01,Truck Drivers,12004,0.0981,Low exposure
+2023-11-01,Truck Drivers,11627,0.1016,Low exposure
+2023-12-01,Truck Drivers,11285,0.1108,Low exposure
+2024-01-01,Truck Drivers,11301,0.1209,Low exposure
+2024-02-01,Truck Drivers,11566,0.1365,Low exposure
+2024-03-01,Truck Drivers,12151,0.1457,Low exposure
+2024-04-01,Truck Drivers,12454,0.1593,Low exposure
+2024-05-01,Truck Drivers,12589,0.1669,Low exposure
+2024-06-01,Truck Drivers,13173,0.182,Low exposure
+2024-07-01,Truck Drivers,12723,0.1973,Low exposure
+2024-08-01,Truck Drivers,13291,0.2076,Low exposure
+2024-09-01,Truck Drivers,12445,0.2254,Low exposure
+2024-10-01,Truck Drivers,12615,0.2361,Low exposure
+2024-11-01,Truck Drivers,11712,0.253,Low exposure
+2024-12-01,Truck Drivers,11589,0.2689,Low exposure
+2025-01-01,Truck Drivers,11412,0.282,Low exposure
+2025-02-01,Truck Drivers,11792,0.3053,Low exposure
+2025-03-01,Truck Drivers,12399,0.3181,Low exposure
+2025-04-01,Truck Drivers,12765,0.3367,Low exposure
+2025-05-01,Truck Drivers,12880,0.3551,Low exposure
+2025-06-01,Truck Drivers,12312,0.3713,Low exposure
+2025-07-01,Truck Drivers,12045,0.3883,Low exposure
+2025-08-01,Truck Drivers,11891,0.4009,Low exposure
+2025-09-01,Truck Drivers,11425,0.4148,Low exposure
+2025-10-01,Truck Drivers,11668,0.4308,Low exposure
+2025-11-01,Truck Drivers,11721,0.4384,Low exposure
+2025-12-01,Truck Drivers,11358,0.4528,Low exposure
+2026-01-01,Truck Drivers,10984,0.4661,Low exposure
+2026-02-01,Truck Drivers,11754,0.4795,Low exposure
+2026-03-01,Truck Drivers,12116,0.4964,Low exposure
+2026-04-01,Truck Drivers,12778,0.5019,Low exposure
+2026-05-01,Truck Drivers,11906,0.5139,Low exposure
+2026-06-01,Truck Drivers,12190,0.5299,Low exposure
+2026-07-01,Truck Drivers,12601,0.5318,Low exposure
+2026-08-01,Truck Drivers,11909,0.5441,Low exposure
+2026-09-01,Truck Drivers,11658,0.5447,Low exposure
+2026-10-01,Truck Drivers,11421,0.5544,Low exposure

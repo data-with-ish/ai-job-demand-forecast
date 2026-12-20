@@ -1,0 +1,31 @@
+model,step,smape,mae,mase
+ETS (Holt-Winters),1,4.024,250.518,0.478
+ETS (Holt-Winters),2,4.769,278.136,0.556
+ETS (Holt-Winters),3,5.327,310.1,0.613
+ETS (Holt-Winters),4,5.709,319.518,0.652
+ETS (Holt-Winters),5,6.427,314.2,0.713
+ETS (Holt-Winters),6,5.962,336.152,0.664
+GBM (no AI index),1,5.824,344.798,0.671
+GBM (no AI index),2,8.038,489.151,0.969
+GBM (no AI index),3,7.164,427.235,0.851
+GBM (no AI index),4,7.267,461.8,0.856
+GBM (no AI index),5,9.81,566.211,1.171
+GBM (no AI index),6,8.418,486.944,0.98
+GBM + AI index,1,5.886,378.567,0.692
+GBM + AI index,2,5.451,333.605,0.639
+GBM + AI index,3,5.014,321.666,0.598
+GBM + AI index,4,5.479,366.293,0.654
+GBM + AI index,5,5.91,314.462,0.671
+GBM + AI index,6,5.41,344.214,0.636
+SARIMAX + AI index,1,4.174,259.55,0.494
+SARIMAX + AI index,2,4.283,277.017,0.507
+SARIMAX + AI index,3,4.963,314.818,0.585
+SARIMAX + AI index,4,5.491,354.142,0.638
+SARIMAX + AI index,5,5.778,358.575,0.668
+SARIMAX + AI index,6,5.795,376.92,0.681
+Seasonal naive,1,9.282,478.75,1.026
+Seasonal naive,2,8.307,387.847,0.913
+Seasonal naive,3,8.004,422.569,0.897
+Seasonal naive,4,9.018,450.639,0.983
+Seasonal naive,5,8.316,347.833,0.888
+Seasonal naive,6,7.713,401.514,0.867

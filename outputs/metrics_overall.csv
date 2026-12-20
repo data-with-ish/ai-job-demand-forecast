@@ -1,0 +1,6 @@
+model,smape,mae,mase
+SARIMAX + AI index,5.081,323.504,0.595
+ETS (Holt-Winters),5.37,301.437,0.613
+GBM + AI index,5.525,343.134,0.649
+GBM (no AI index),7.754,462.69,0.916
+Seasonal naive,8.44,414.859,0.929
